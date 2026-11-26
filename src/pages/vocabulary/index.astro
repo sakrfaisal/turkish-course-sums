@@ -1,0 +1,46 @@
+---
+import { getCoverage } from '../../lib/course';
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import BidiText from '../../components/BidiText.astro';
+import { getVocabulary, getLessons, getGrammar, lessonUrl, arabic, TRANSCRIPT_URL } from '../../lib/course';
+const [words, lessons, rules] = await Promise.all([getVocabulary(), getLessons(), getGrammar()]);
+const coverage = await getCoverage();
+---
+<Base title="كلمات الدورة في سياقها" active="vocabulary">
+  <main id="main" class="page-shell reference-page" data-vocabulary>
+    <header class="reference-heading">
+      <h1>كلمة تعرفها. ومعنى يعود.</h1>
+      <p class="article-lead">ابحث بالعربية أو التركية، وافتح الكلمة لترى مثالها وصيغها من الدورة.</p>
+      <div class="scope-note"><span class="scope-dot"></span> {arabic(words.length)} كلمة من {coverage}. اللواحق مشروحة في تبويب القواعد.</div>
+    </header>
+    <div class="vocabulary-toolbar">
+      <form class="word-filters js-only" role="search">
+        <div class="search-field"><label for="word-search" class="sr-only">ابحث عن كلمة أو معنى أو صيغة</label><Icon name="search" size={21} /><input id="word-search" name="q" type="search" dir="auto" placeholder="كلمة، معنى، أو صيغة… مثل yorgunum" autocomplete="off" spellcheck="false" /></div>
+        <div class="lesson-filter"><label for="word-lesson">ظهرت في</label><select id="word-lesson" name="lesson"><option value="">كل دروس العينة</option>{lessons.map((lesson) => <option value={lesson.id}>الدرس {arabic(lesson.data.number)}</option>)}</select></div>
+      </form>
+      <div class="vocabulary-options"><span data-result-count role="status" aria-live="polite">{arabic(words.length)} كلمة</span><button type="button" class="text-button js-only" data-toggle-meanings aria-pressed="false"><Icon name="leaf" size={17} /><span data-meanings-label>أخفِ المعاني واختبر نفسك</span></button></div>
+    </div>
+
+    <div class="word-table-heading" aria-hidden="true"><span>الكلمة التركية</span><span>المعنى في الدرس</span><span>أول درس متاح</span></div>
+    <div class="word-list">
+      {words.map((word) => <details class="word-row" id={word.id} data-word data-lessons={JSON.stringify(word.data.lessons)} data-word-search={[word.data.word, word.id, word.data.meaning, ...word.data.forms.flatMap((form) => [form.text, form.meaning])].join(' ')}>
+        <summary>
+          <span class="word-head"><bdi lang="tr" dir="ltr">{word.data.word}</bdi><small>{word.data.kind}</small></span>
+          <span class="word-meaning" data-word-meaning>{word.data.meaning}</span>
+          <span class="meaning-placeholder" data-meaning-placeholder hidden>فكّر في المعنى، ثم افتح الكلمة</span>
+          <span class="word-first">درس {arabic(Number(word.data.firstLesson))}<Icon name="chevron" size={17} /></span>
+        </summary>
+        <div class="word-body">
+          {word.data.note && <p class="word-note">{word.data.note}</p>}
+          <div class="word-example"><span class="origin">مثال من المصدر</span><p lang="tr" dir="ltr">{word.data.example}</p><p>{word.data.translation}</p></div>
+          {word.data.forms.length > 0 && <div class="word-forms"><h3>صيغ ظهرت في الدروس</h3><ul>{word.data.forms.map((form) => <li><bdi lang="tr" dir="ltr">{form.text}</bdi><span>{form.meaning}</span></li>)}</ul></div>}
+          <div class="word-connections"><div><h3>ظهرت في</h3><div class="chips">{word.data.lessons.map((id) => <a href={lessonUrl(id)}>الدرس {arabic(Number(id))}</a>)}</div></div><div><h3>افهم تركيبها</h3><div class="chips">{rules.filter((rule) => word.data.grammar.includes(rule.id)).map((rule) => <a href={'/grammar/' + rule.id + '/'}><span><BidiText text={rule.data.title} /></span></a>)}</div></div></div>
+          <p class="word-source"><a href={TRANSCRIPT_URL + '#page=' + word.data.source.pages[0]} target="_blank" rel="noopener noreferrer">راجع المصدر</a>، صفحات {word.data.source.pages.map(arabic).join('، ')}.</p>
+        </div>
+      </details>)}
+    </div>
+    <div class="empty-results" data-empty-results hidden><Icon name="search" size={32} /><h2>لم نجد كلمة بهذه الخيارات.</h2><p>جرّب جزءًا من الكلمة، أو معناها بالعربية، أو اختر جميع الدروس.</p><button type="button" class="button secondary" data-reset-search>امسح البحث والتصفية</button></div>
+    <p class="quiet-note">الصيغ المتصلة مثل <bdi lang="tr" dir="ltr">boşum</bdi> و<bdi lang="tr" dir="ltr">boşsun</bdi> موجودة تحت الكلمة الأساسية <a href="#bos" lang="tr" dir="ltr">boş</a>. يمكنك البحث عنها أيضًا.</p>
+  </main>
+</Base>

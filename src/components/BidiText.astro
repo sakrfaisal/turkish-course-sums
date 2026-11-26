@@ -1,0 +1,6 @@
+---
+interface Props { text: string; }
+const { text } = Astro.props;
+const parts = text.split(/(-?\p{Script=Latin}+(?:[’']\p{Script=Latin}+)*(?:(?:[ \t]+|[ \t]*[→+/=,][ \t]*)-?\p{Script=Latin}+(?:[’']\p{Script=Latin}+)*)*)/u);
+---
+{parts.map((part) => /^-?\p{Script=Latin}/u.test(part) ? <bdi lang="tr" dir="ltr">{part}</bdi> : part)}

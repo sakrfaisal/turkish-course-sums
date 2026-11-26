@@ -1,0 +1,32 @@
+---
+import { getCoverage } from '../../lib/course';
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import BidiText from '../../components/BidiText.astro';
+import { getGrammar, getLessons, arabic, lessonUrl } from '../../lib/course';
+const [rules, lessons] = await Promise.all([getGrammar(), getLessons()]);
+const topics = [...new Set(rules.map((rule) => rule.data.topic))];
+const coverage = await getCoverage();
+---
+<Base title="القواعد حسب الموضوع" active="grammar">
+  <main id="main" class="page-shell reference-page">
+    <header class="reference-heading">
+      <h1>القاعدة في مكان واحد.</h1>
+      <p class="article-lead">مختصر مرتب حسب الموضوع، مع أمثلة وروابط للدروس التي بنت الفكرة.</p>
+      <div class="scope-note"><span class="scope-dot"></span> يغطي هذا المرجع حاليًا {coverage} فقط. يتوسع مع استكمال بقية الدورة.</div>
+    </header>
+    <div class="reference-layout">
+      <aside class="topic-rail"><p class="rail-heading">حسب الموضوع</p><nav aria-label="موضوعات القواعد">{topics.map((topic, i) => <a href={'#topic-' + i}>{topic}</a>)}</nav><small>{arabic(rules.length)} قواعد في هذه العينة</small></aside>
+      <div class="rules-content">
+        {topics.map((topic, i) => <section class="rule-topic" id={'topic-' + i} aria-labelledby={'topic-heading-' + i}>
+          <h2 id={'topic-heading-' + i}>{topic}</h2>
+          <div class="rule-list">{rules.filter((rule) => rule.data.topic === topic).map((rule) => <article class="rule-card">
+            <a class="rule-main-link" href={'/grammar/' + rule.id + '/'}><div><h3><BidiText text={rule.data.title} /></h3><p><BidiText text={rule.data.description} /></p></div><Icon name="arrow" size={19} /></a>
+            <div class="rule-card-bottom"><bdi lang="tr" dir="ltr">{rule.data.examples[0].text}</bdi><div class="source-lessons" aria-label="الدروس المرتبطة">{rule.data.lessons.map((id) => <a href={lessonUrl(id)}>درس {arabic(Number(id))}</a>)}</div></div>
+          </article>)}</div>
+        </section>)}
+        <p class="quiet-note">هذا مرجع للمراجعة حسب الموضوع. لتتبّع بناء الفكرة من البداية، افتح <a href={lessonUrl(lessons[0].id)}>الدروس بترتيبها</a>.</p>
+      </div>
+    </div>
+  </main>
+</Base>

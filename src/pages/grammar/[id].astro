@@ -1,0 +1,26 @@
+---
+import { getCoverage } from '../../lib/course';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import Sentence from '../../components/Sentence.astro';
+import BidiText from '../../components/BidiText.astro';
+import { getGrammar, getLessons, lessonUrl, arabic, TRANSCRIPT_URL } from '../../lib/course';
+export async function getStaticPaths() {
+  return (await getGrammar()).map((rule) => ({ params: { id: rule.id }, props: { rule } }));
+}
+const { rule } = Astro.props;
+const { Content } = await render(rule);
+const related = (await getLessons()).filter((lesson) => rule.data.lessons.includes(lesson.id));
+const coverage = await getCoverage();
+---
+<Base title={rule.data.title} active="grammar">
+  <main id="main" class="page-shell narrow-page">
+    <a class="back-link" href="/grammar/"><Icon name="arrow" size={16} /> كل القواعد</a>
+    <header class="reference-heading"><h1><BidiText text={rule.data.title} /></h1><p class="article-lead"><BidiText text={rule.data.description} /></p><p class="scope-note">{rule.data.topic} · ضمن مرجع عينة {coverage}.</p></header>
+    <div class="prose rule-prose"><Content /></div>
+    <section class="source-examples" aria-labelledby="rule-examples"><div class="section-heading compact-heading"><h2 id="rule-examples">أمثلة من الدورة</h2><span class="origin">من المصدر</span></div>{rule.data.examples.map((example) => <Sentence {...example} />)}</section>
+    <section class="related-section"><h2>ارجع إلى شرحها في الدروس</h2><div class="related-lesson-list">{related.map((lesson) => <a href={lessonUrl(lesson.id)}><span class="rail-number" dir="ltr">{lesson.id}</span><strong><BidiText text={lesson.data.title} /></strong><Icon name="arrow" size={17} /></a>)}</div></section>
+    <aside class="source-note"><strong>مرجع القاعدة</strong><p>الدروس {rule.data.lessons.map((id) => arabic(Number(id))).join('، ')}، وصفحات {rule.data.source.pages.map(arabic).join('، ')} من <a href={TRANSCRIPT_URL + '#page=' + rule.data.source.pages[0]} target="_blank" rel="noopener noreferrer">التفريغ الرسمي</a>.</p></aside>
+  </main>
+</Base>

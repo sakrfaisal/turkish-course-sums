@@ -1,0 +1,29 @@
+---
+import Icon from './Icon.astro';
+import Sentence from './Sentence.astro';
+import BidiText from './BidiText.astro';
+import type { SentencePart } from '../content.config';
+interface Props {
+  index: number;
+  exercise: {
+    prompt: string; origin: 'course' | 'added'; answer: string; translation?: string;
+    reason: string; parts?: SentencePart[];
+  };
+}
+const { index, exercise } = Astro.props;
+---
+<article class="exercise">
+  <div class="exercise-top">
+    <span class="exercise-number">{String(index + 1).padStart(2, '0')}</span>
+    <span class="origin">{exercise.origin === 'course' ? 'من الدرس' : 'تدريب إضافي'}</span>
+  </div>
+  <h3><BidiText text={exercise.prompt} /></h3>
+  <details class="answer-reveal">
+    <summary>اكشف الإجابة والتفسير <Icon name="chevron" size={18} /></summary>
+    <div class="answer-body">
+      {exercise.parts?.length ? <Sentence text={exercise.answer} translation={exercise.translation || ''} parts={exercise.parts} compact />
+        : <p class="orientation-answer">{exercise.answer}</p>}
+      <p class="answer-reason"><BidiText text={exercise.reason} /></p>
+    </div>
+  </details>
+</article>

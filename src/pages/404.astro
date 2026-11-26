@@ -1,0 +1,9 @@
+---
+import { getCoverage } from '../lib/course';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+const coverage = await getCoverage();
+---
+<Base title="الصفحة غير موجودة">
+  <main id="main" class="page-shell empty-page"><span class="error-number" dir="ltr">404</span><h1>هذه الصفحة ليست في الدفتر.</h1><p>قد يكون الرابط غير صحيح، أو أن الدرس لم يُجهّز بعد. عينة {coverage} متاحة من الفهرس.</p><a class="button primary" href="/">افتح فهرس الدروس <Icon name="arrow" size={18} /></a></main>
+</Base>

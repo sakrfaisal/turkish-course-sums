@@ -1,0 +1,35 @@
+---
+import type { SentencePart } from '../content.config';
+
+interface Props {
+  text: string;
+  translation: string;
+  parts: SentencePart[];
+  compact?: boolean;
+}
+const { text, translation, parts, compact = false } = Astro.props;
+---
+<div class:list={['sentence', { compact }]}>
+  <p class="sr-only" lang="tr" dir="ltr">{text}</p>
+  <ol class="sentence-parts" dir="ltr" lang="ar" role="list" aria-label="تفكيك الجملة">
+    {parts.map(({ stem, meaning, suffixes = [] }) => (
+      <li class="word-piece">
+        <bdi class="piece-turkish" lang="tr" dir="ltr">{stem + suffixes.map((suffix) => suffix.text).join('')}</bdi>
+        {suffixes.length ? (
+          <ol class="morphemes" role="list" aria-label="أجزاء الكلمة">
+            {[{ text: stem, meaning }, ...suffixes].map((part, index) => (
+              <li class="morpheme">
+                {index > 0 && <span class="morpheme-join" aria-hidden="true">+</span>}
+                <span class="morpheme-body">
+                  <bdi class:list={['morpheme-text', { suffix: index > 0 }]} lang="tr" dir="ltr">{part.text}</bdi>
+                  <span class="piece-meaning" dir="rtl">{part.meaning}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        ) : <span class="piece-meaning" dir="rtl">{meaning}</span>}
+      </li>
+    ))}
+  </ol>
+  <p class="sentence-translation">{translation}</p>
+</div>

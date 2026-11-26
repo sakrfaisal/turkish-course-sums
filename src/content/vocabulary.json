@@ -1,0 +1,2746 @@
+[
+  {
+    "id": "sosyal",
+    "word": "sosyal",
+    "meaning": "اجتماعي",
+    "kind": "صفة",
+    "lessons": [
+      "02",
+      "03"
+    ],
+    "example": "Sosyalim.",
+    "translation": "أنا اجتماعي.",
+    "grammar": [
+      "personal-endings",
+      "pronouns"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "sosyalim",
+        "meaning": "أنا اجتماعي"
+      },
+      {
+        "text": "sosyalsin",
+        "meaning": "أنت اجتماعي"
+      }
+    ],
+    "source": {
+      "pages": [
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "asosyal",
+    "word": "asosyal",
+    "meaning": "غير اجتماعي",
+    "kind": "صفة",
+    "lessons": [
+      "02"
+    ],
+    "example": "Asosyalim.",
+    "translation": "أنا غير اجتماعي.",
+    "note": "تستخدم هنا لوصف الميل إلى قلة الاختلاط بالآخرين.",
+    "grammar": [
+      "personal-endings"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "asosyalim",
+        "meaning": "أنا غير اجتماعي"
+      }
+    ],
+    "source": {
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "aktif",
+    "word": "aktif",
+    "meaning": "نشيط",
+    "kind": "صفة",
+    "lessons": [
+      "02",
+      "03"
+    ],
+    "example": "Ben çok aktif değilim.",
+    "translation": "أنا لست نشيطًا جدًا.",
+    "grammar": [
+      "personal-endings",
+      "negation",
+      "intensity"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "aktifim",
+        "meaning": "أنا نشيط"
+      },
+      {
+        "text": "aktifsin",
+        "meaning": "أنت نشيط"
+      }
+    ],
+    "source": {
+      "pages": [
+        4,
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "id": "profesyonel",
+    "word": "profesyonel",
+    "meaning": "محترف / مهني",
+    "kind": "صفة",
+    "lessons": [
+      "02",
+      "03",
+      "20"
+    ],
+    "example": "Ben çok profesyonelim.",
+    "translation": "أنا محترف جدًا.",
+    "grammar": [
+      "personal-endings",
+      "pronouns",
+      "intensity"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "profesyonelim",
+        "meaning": "أنا محترف"
+      },
+      {
+        "text": "profesyonelsin",
+        "meaning": "أنت محترف"
+      }
+    ],
+    "source": {
+      "pages": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "id": "ben",
+    "word": "ben",
+    "meaning": "أنا",
+    "kind": "ضمير",
+    "lessons": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "08",
+      "11",
+      "13",
+      "16",
+      "22",
+      "23"
+    ],
+    "example": "Ben profesyonelim.",
+    "translation": "أنا محترف، مع توكيد «أنا».",
+    "note": "قد يُحذف الضمير عندما تدل النهاية على المتكلم؛ نذكره للتوكيد أو المقابلة.",
+    "grammar": [
+      "pronouns"
+    ],
+    "firstLesson": "02",
+    "forms": [],
+    "source": {
+      "pages": [
+        4,
+        5,
+        8,
+        10
+      ]
+    }
+  },
+  {
+    "id": "optimist",
+    "word": "optimist",
+    "meaning": "متفائل",
+    "kind": "اسم",
+    "lessons": [
+      "02",
+      "03"
+    ],
+    "example": "Ben optimistim ama sen değilsin.",
+    "translation": "أنا متفائل، لكنك لست كذلك.",
+    "grammar": [
+      "personal-endings",
+      "contrast"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "optimistim",
+        "meaning": "أنا متفائل"
+      }
+    ],
+    "source": {
+      "pages": [
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "id": "komik",
+    "word": "komik",
+    "meaning": "مضحك",
+    "kind": "صفة",
+    "lessons": [
+      "02",
+      "03"
+    ],
+    "example": "Çok komik değilim.",
+    "translation": "لست مضحكًا جدًا.",
+    "grammar": [
+      "personal-endings",
+      "intensity",
+      "negation"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "komiksin",
+        "meaning": "أنت مضحك"
+      }
+    ],
+    "source": {
+      "pages": [
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "id": "cok",
+    "word": "çok",
+    "meaning": "جدًا",
+    "kind": "أداة",
+    "lessons": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "21"
+    ],
+    "example": "Çok güzelsin.",
+    "translation": "أنت جميل جدًا.",
+    "note": "معناها في أمثلة العينة «جدًا»، وتأتي كلمة مستقلة قبل الوصف.",
+    "grammar": [
+      "intensity"
+    ],
+    "firstLesson": "02",
+    "forms": [],
+    "source": {
+      "pages": [
+        5,
+        6,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "id": "guzel",
+    "word": "güzel",
+    "meaning": "جميل",
+    "kind": "صفة",
+    "lessons": [
+      "02"
+    ],
+    "example": "Çok güzel.",
+    "translation": "جميل جدًا؛ وتُستخدم في الحوار أيضًا للإشادة بمعنى «رائع».",
+    "grammar": [
+      "personal-endings",
+      "intensity"
+    ],
+    "firstLesson": "02",
+    "forms": [
+      {
+        "text": "güzelsin",
+        "meaning": "أنت جميل"
+      }
+    ],
+    "source": {
+      "pages": [
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "id": "degil",
+    "word": "değil",
+    "meaning": "ليس / أداة نفي الوصف",
+    "kind": "أداة",
+    "lessons": [
+      "03",
+      "04",
+      "05",
+      "06",
+      "08",
+      "13",
+      "14",
+      "16",
+      "17",
+      "19",
+      "20",
+      "22"
+    ],
+    "example": "Doktor değilim.",
+    "translation": "لست طبيبًا.",
+    "note": "النهاية الشخصية متصلة بكلمة النفي في هذا النمط.",
+    "grammar": [
+      "negation",
+      "vowel-harmony"
+    ],
+    "firstLesson": "03",
+    "forms": [
+      {
+        "text": "değilim",
+        "meaning": "لستُ"
+      },
+      {
+        "text": "değilsin",
+        "meaning": "لستَ / لستِ"
+      },
+      {
+        "text": "değiliz",
+        "meaning": "لسنا"
+      }
+    ],
+    "source": {
+      "pages": [
+        6,
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "id": "sen",
+    "word": "sen",
+    "meaning": "أنت، مفرد غير رسمي",
+    "kind": "ضمير",
+    "lessons": [
+      "03",
+      "04",
+      "05",
+      "06",
+      "13",
+      "23"
+    ],
+    "example": "Sen aktifsin.",
+    "translation": "أنت نشيط، مع توكيد «أنت».",
+    "grammar": [
+      "pronouns"
+    ],
+    "firstLesson": "03",
+    "forms": [],
+    "source": {
+      "pages": [
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ama",
+    "word": "ama",
+    "meaning": "لكن",
+    "kind": "أداة",
+    "lessons": [
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "09",
+      "11",
+      "21",
+      "22"
+    ],
+    "example": "Boşum ama yorgunum.",
+    "translation": "أنا متفرغ، لكنني متعب.",
+    "grammar": [
+      "contrast"
+    ],
+    "firstLesson": "03",
+    "forms": [],
+    "source": {
+      "pages": [
+        7,
+        8,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "id": "doktor",
+    "word": "doktor",
+    "meaning": "طبيب",
+    "kind": "اسم",
+    "lessons": [
+      "04",
+      "20"
+    ],
+    "example": "Doktor değilim.",
+    "translation": "لست طبيبًا.",
+    "grammar": [
+      "personal-endings",
+      "vowel-harmony",
+      "negation"
+    ],
+    "firstLesson": "04",
+    "forms": [
+      {
+        "text": "doktorum",
+        "meaning": "أنا طبيب"
+      },
+      {
+        "text": "doktorsun",
+        "meaning": "أنت طبيب"
+      }
+    ],
+    "source": {
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "sampiyon",
+    "word": "şampiyon",
+    "meaning": "بطل",
+    "kind": "اسم",
+    "lessons": [
+      "04"
+    ],
+    "example": "Şampiyonum.",
+    "translation": "أنا بطل.",
+    "grammar": [
+      "personal-endings",
+      "vowel-harmony"
+    ],
+    "firstLesson": "04",
+    "forms": [
+      {
+        "text": "şampiyonum",
+        "meaning": "أنا بطل"
+      },
+      {
+        "text": "şampiyonsun",
+        "meaning": "أنت بطل"
+      }
+    ],
+    "source": {
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "bos",
+    "word": "boş",
+    "meaning": "فارغ / متفرغ",
+    "kind": "صفة",
+    "lessons": [
+      "04",
+      "05",
+      "06",
+      "13",
+      "14",
+      "22",
+      "24"
+    ],
+    "example": "Boşum ama yorgunum.",
+    "translation": "أنا متفرغ، لكنني متعب.",
+    "note": "«متفرغ» هنا بمعنى أن وقتك خالٍ من ارتباط؛ لا تعني الكلمة «مجاني».",
+    "grammar": [
+      "personal-endings",
+      "vowel-harmony",
+      "contrast",
+      "plural-lar-ler"
+    ],
+    "firstLesson": "04",
+    "forms": [
+      {
+        "text": "boşum",
+        "meaning": "أنا متفرغ"
+      },
+      {
+        "text": "boşsun",
+        "meaning": "أنت متفرغ"
+      },
+      {
+        "text": "boşuz",
+        "meaning": "نحن متفرغون"
+      },
+      {
+        "text": "boşlar",
+        "meaning": "إنها فارغة، لجمع مفهوم من السياق"
+      }
+    ],
+    "source": {
+      "pages": [
+        9,
+        10,
+        11,
+        61
+      ]
+    }
+  },
+  {
+    "id": "turist",
+    "word": "turist",
+    "meaning": "سائح",
+    "kind": "اسم",
+    "lessons": [
+      "04",
+      "13",
+      "25"
+    ],
+    "example": "Ben turistim.",
+    "translation": "أنا سائح.",
+    "grammar": [
+      "personal-endings",
+      "vowel-harmony",
+      "plural-lar-ler"
+    ],
+    "firstLesson": "04",
+    "forms": [
+      {
+        "text": "turistim",
+        "meaning": "أنا سائح"
+      },
+      {
+        "text": "turistsin",
+        "meaning": "أنت سائح"
+      },
+      {
+        "text": "turistiz",
+        "meaning": "نحن سياح"
+      },
+      {
+        "text": "turistler",
+        "meaning": "سياح"
+      }
+    ],
+    "source": {
+      "pages": [
+        10,
+        63
+      ]
+    }
+  },
+  {
+    "id": "yorgun",
+    "word": "yorgun",
+    "meaning": "متعب",
+    "kind": "صفة",
+    "lessons": [
+      "04",
+      "05",
+      "06",
+      "07",
+      "13",
+      "21"
+    ],
+    "example": "Çok yorgun değilim.",
+    "translation": "لست متعبًا جدًا.",
+    "grammar": [
+      "personal-endings",
+      "vowel-harmony",
+      "negation",
+      "intensity"
+    ],
+    "firstLesson": "04",
+    "forms": [
+      {
+        "text": "yorgunum",
+        "meaning": "أنا متعب"
+      },
+      {
+        "text": "yorgunsun",
+        "meaning": "أنت متعب"
+      },
+      {
+        "text": "yorgunuz",
+        "meaning": "نحن متعبون"
+      }
+    ],
+    "source": {
+      "pages": [
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "id": "okumak",
+    "word": "okumak",
+    "meaning": "أن يقرأ",
+    "kind": "فعل",
+    "example": "Okuyorsun.",
+    "translation": "أنت تقرأ.",
+    "grammar": [
+      "present-reading"
+    ],
+    "lessons": [
+      "12",
+      "15",
+      "19",
+      "20"
+    ],
+    "firstLesson": "12",
+    "forms": [
+      {
+        "text": "okuyor",
+        "meaning": "هو / هي تقرأ الآن"
+      },
+      {
+        "text": "okuyorsun",
+        "meaning": "أنت تقرأ"
+      },
+      {
+        "text": "oku",
+        "meaning": "اقرأ: أمر"
+      },
+      {
+        "text": "okuma",
+        "meaning": "لا تقرأ"
+      }
+    ],
+    "source": {
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "nasil",
+    "word": "nasıl",
+    "meaning": "كيف",
+    "kind": "أداة",
+    "example": "Nasılsın?",
+    "translation": "كيف حالك؟",
+    "grammar": [
+      "dotless-harmony"
+    ],
+    "lessons": [
+      "12",
+      "13",
+      "14",
+      "18"
+    ],
+    "firstLesson": "12",
+    "forms": [
+      {
+        "text": "nasılsın",
+        "meaning": "كيف حالك؟"
+      },
+      {
+        "text": "nasılız",
+        "meaning": "كيف حالنا؟"
+      }
+    ],
+    "source": {
+      "pages": [
+        29,
+        30
+      ]
+    }
+  },
+  {
+    "id": "yapmak",
+    "word": "yapmak",
+    "meaning": "أن يفعل / يصنع",
+    "kind": "فعل",
+    "example": "Ne yapmak istiyorsun?",
+    "translation": "ماذا تريد أن تفعل؟",
+    "grammar": [
+      "present-reading",
+      "dotless-harmony"
+    ],
+    "lessons": [
+      "08",
+      "09",
+      "12",
+      "15",
+      "19",
+      "21"
+    ],
+    "firstLesson": "08",
+    "forms": [
+      {
+        "text": "yapıyor",
+        "meaning": "هو / هي تفعل"
+      },
+      {
+        "text": "yapıyorum",
+        "meaning": "أنا أفعل"
+      },
+      {
+        "text": "yapıyorsun",
+        "meaning": "أنت تفعل"
+      },
+      {
+        "text": "yap",
+        "meaning": "افعل / اصنع: أمر"
+      },
+      {
+        "text": "yapma",
+        "meaning": "لا تفعل"
+      }
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "almak",
+    "word": "almak",
+    "meaning": "أن يأخذ / يشتري",
+    "kind": "فعل",
+    "example": "Almak istiyorum.",
+    "translation": "أريد أن أشتريه / آخذه.",
+    "grammar": [
+      "dotless-harmony"
+    ],
+    "lessons": [
+      "05",
+      "06",
+      "07",
+      "12",
+      "13",
+      "15",
+      "19"
+    ],
+    "firstLesson": "05",
+    "forms": [
+      {
+        "text": "alıyorum",
+        "meaning": "أنا آخذ / أشتري"
+      },
+      {
+        "text": "alıyorsun",
+        "meaning": "أنت تأخذ / تشتري"
+      },
+      {
+        "text": "alıyoruz",
+        "meaning": "نحن نأخذه / نشتريه"
+      },
+      {
+        "text": "al",
+        "meaning": "خذه / اشتره: أمر"
+      },
+      {
+        "text": "alma",
+        "meaning": "لا تأخذه / لا تشتره"
+      }
+    ],
+    "source": {
+      "pages": [
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "id": "simdi",
+    "word": "şimdi",
+    "meaning": "الآن",
+    "kind": "أداة",
+    "example": "Şimdi yorgunum.",
+    "translation": "أنا متعب الآن.",
+    "grammar": [
+      "now-emphasis"
+    ],
+    "lessons": [
+      "05",
+      "06",
+      "07",
+      "10",
+      "11",
+      "12",
+      "13",
+      "17",
+      "19"
+    ],
+    "firstLesson": "05",
+    "forms": [],
+    "source": {
+      "pages": [
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "id": "neden",
+    "word": "neden",
+    "meaning": "لماذا؛ وتأتي اسمًا بمعنى سبب",
+    "kind": "أداة",
+    "example": "Neden gidiyorsun?",
+    "translation": "لماذا تذهب؟",
+    "grammar": [
+      "now-emphasis",
+      "plural-lar-ler"
+    ],
+    "lessons": [
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "20",
+      "22"
+    ],
+    "firstLesson": "10",
+    "forms": [
+      {
+        "text": "nedenler",
+        "meaning": "أسباب"
+      }
+    ],
+    "source": {
+      "pages": [
+        23,
+        24,
+        25,
+        56
+      ]
+    }
+  },
+  {
+    "id": "yemek",
+    "word": "yemek",
+    "meaning": "طعام؛ وتأتي أيضًا مصدرًا «أن يأكل»",
+    "kind": "اسم",
+    "example": "Yemek yemek istiyorum.",
+    "translation": "أريد أن آكل.",
+    "grammar": [
+      "present-reading",
+      "plural-lar-ler"
+    ],
+    "lessons": [
+      "09",
+      "11",
+      "12",
+      "15",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "firstLesson": "09",
+    "forms": [
+      {
+        "text": "yiyor",
+        "meaning": "هو / هي يأكل"
+      },
+      {
+        "text": "yiyorum",
+        "meaning": "أنا آكل"
+      },
+      {
+        "text": "yiyorsun",
+        "meaning": "أنت تأكل"
+      },
+      {
+        "text": "ye",
+        "meaning": "كُل: أمر"
+      },
+      {
+        "text": "yeme",
+        "meaning": "لا تأكله"
+      },
+      {
+        "text": "yemiyorum",
+        "meaning": "أنا لا آكل"
+      },
+      {
+        "text": "yemekler",
+        "meaning": "وجبات"
+      }
+    ],
+    "source": {
+      "pages": [
+        21,
+        22,
+        23,
+        56
+      ]
+    },
+    "note": "تأتي اسمًا بمعنى «طعام» أو «وجبة»، وتأتي مصدرًا بمعنى «أن يأكل». ميّز الوظيفة من السياق."
+  },
+  {
+    "id": "istemek",
+    "word": "istemek",
+    "meaning": "أن يريد",
+    "kind": "فعل",
+    "example": "Almak istiyorum.",
+    "translation": "أريد أن أشتريه / آخذه.",
+    "grammar": [
+      "present-reading",
+      "plural-lar-ler"
+    ],
+    "lessons": [
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "14",
+      "16",
+      "17",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "firstLesson": "05",
+    "forms": [
+      {
+        "text": "istiyorsun",
+        "meaning": "أنت تريد"
+      },
+      {
+        "text": "istiyoruz",
+        "meaning": "نحن نريد"
+      },
+      {
+        "text": "istemiyor",
+        "meaning": "هو / هي لا يريد"
+      },
+      {
+        "text": "istemiyorum",
+        "meaning": "أنا لا أريد"
+      },
+      {
+        "text": "istemiyorsun",
+        "meaning": "أنت لا تريد"
+      },
+      {
+        "text": "istiyorlar",
+        "meaning": "هم يريدون"
+      }
+    ],
+    "source": {
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        55
+      ]
+    }
+  },
+  {
+    "id": "ne",
+    "word": "ne",
+    "meaning": "ماذا / أيّ",
+    "kind": "أداة",
+    "example": "Ne istiyorsun?",
+    "translation": "ماذا تريد؟",
+    "grammar": [
+      "present-reading"
+    ],
+    "lessons": [
+      "07",
+      "08",
+      "09",
+      "11",
+      "12",
+      "13",
+      "18"
+    ],
+    "firstLesson": "07",
+    "forms": [],
+    "source": {
+      "pages": [
+        16,
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": "haber",
+    "word": "haber",
+    "meaning": "خبر / أخبار",
+    "kind": "اسم",
+    "example": "Ne haber?",
+    "translation": "ما الأخبار؟",
+    "note": "يذكر الدرس أيضًا الاختصار الدارج Naber? للتعبير نفسه.",
+    "grammar": [],
+    "lessons": [
+      "12"
+    ],
+    "firstLesson": "12",
+    "forms": [],
+    "source": {
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "yurumek",
+    "word": "yürümek",
+    "meaning": "أن يمشي",
+    "kind": "فعل",
+    "example": "yürümek",
+    "translation": "أن يمشي؛ ذُكر في تعليق جانبي عن أصل الصيغة، دون تدريب تصريفه.",
+    "grammar": [],
+    "lessons": [
+      "12"
+    ],
+    "firstLesson": "12",
+    "forms": [],
+    "source": {
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "bu",
+    "word": "bu",
+    "meaning": "هذا / هذه",
+    "kind": "ضمير",
+    "lessons": [
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "13",
+      "14",
+      "17",
+      "20",
+      "23",
+      "24",
+      "25"
+    ],
+    "firstLesson": "06",
+    "example": "Bu akşam almak istiyorum.",
+    "translation": "أريد أن أشتريه هذا المساء.",
+    "forms": [
+      {
+        "text": "bunu",
+        "meaning": "هذا، صيغة المفعول"
+      },
+      {
+        "text": "bunlar",
+        "meaning": "هذه الأشياء"
+      },
+      {
+        "text": "bunları",
+        "meaning": "هذه الأشياء، صيغة المفعول"
+      }
+    ],
+    "note": "لا تتغير بحسب جنس الاسم؛ bu akşam = هذا المساء.",
+    "grammar": [
+      "third-person",
+      "time-order",
+      "waiting-objects",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        14,
+        15,
+        16,
+        60,
+        61,
+        62
+      ]
+    }
+  },
+  {
+    "id": "aksam",
+    "word": "akşam",
+    "meaning": "مساء؛ bu akşam = هذا المساء",
+    "kind": "اسم",
+    "lessons": [
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "13",
+      "14",
+      "23",
+      "24"
+    ],
+    "firstLesson": "06",
+    "example": "Bu akşam boşum ama sen değilsin.",
+    "translation": "أنا متفرغ هذا المساء، لكن أنت لست كذلك.",
+    "forms": [
+      {
+        "text": "bu akşam",
+        "meaning": "هذا المساء"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "time-order"
+    ],
+    "source": {
+      "pages": [
+        14,
+        15,
+        16
+      ]
+    }
+  },
+  {
+    "id": "dus",
+    "word": "duş",
+    "meaning": "دش / استحمام",
+    "kind": "اسم",
+    "lessons": [
+      "07"
+    ],
+    "firstLesson": "07",
+    "example": "Duş almak istiyorum.",
+    "translation": "أريد أن أستحم.",
+    "forms": [
+      {
+        "text": "duş almak",
+        "meaning": "أن يستحم"
+      }
+    ],
+    "grammar": [
+      "infinitive-harmony",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        16,
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": "bilmek",
+    "word": "bilmek",
+    "meaning": "أن يعرف",
+    "kind": "فعل",
+    "lessons": [
+      "07",
+      "10",
+      "13",
+      "15"
+    ],
+    "firstLesson": "07",
+    "example": "Ne bilmek istiyorsun?",
+    "translation": "ماذا تريد أن تعرف؟",
+    "forms": [
+      {
+        "text": "biliyor",
+        "meaning": "هو / هي يعرف"
+      },
+      {
+        "text": "biliyorum",
+        "meaning": "أنا أعرف"
+      },
+      {
+        "text": "biliyorsun",
+        "meaning": "أنت تعرف"
+      },
+      {
+        "text": "biliyoruz",
+        "meaning": "نحن نعرف"
+      }
+    ],
+    "grammar": [
+      "infinitive-harmony",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        16,
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "id": "gitmek",
+    "word": "gitmek",
+    "meaning": "أن يذهب",
+    "kind": "فعل",
+    "lessons": [
+      "07",
+      "08",
+      "10",
+      "13",
+      "15",
+      "17",
+      "18",
+      "19",
+      "20",
+      "22",
+      "25"
+    ],
+    "firstLesson": "07",
+    "example": "Bu akşam gitmek istiyorum.",
+    "translation": "أريد أن أذهب هذا المساء.",
+    "forms": [
+      {
+        "text": "gidiyor",
+        "meaning": "هو / هي يذهب"
+      },
+      {
+        "text": "gidiyorum",
+        "meaning": "أنا أذهب"
+      },
+      {
+        "text": "gidiyorsun",
+        "meaning": "أنت تذهب"
+      },
+      {
+        "text": "gidiyoruz",
+        "meaning": "نحن نذهب"
+      },
+      {
+        "text": "git",
+        "meaning": "اذهب: أمر مفرد غير رسمي"
+      },
+      {
+        "text": "gitme",
+        "meaning": "لا تذهب"
+      },
+      {
+        "text": "gitmiyorum",
+        "meaning": "أنا لا أذهب"
+      },
+      {
+        "text": "gidiyorlar",
+        "meaning": "هم يذهبون"
+      }
+    ],
+    "note": "تظهر d في الحاضر المثبت، وتبقى t في gitmiyorum.",
+    "grammar": [
+      "infinitive-harmony",
+      "want-infinitive",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        16,
+        17,
+        18,
+        55,
+        62
+      ]
+    }
+  },
+  {
+    "id": "o",
+    "word": "o",
+    "meaning": "هو / هي؛ ولغير العاقل أو للإشارة إلى «ذلك» بحسب السياق",
+    "kind": "ضمير",
+    "lessons": [
+      "08",
+      "09",
+      "11",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "firstLesson": "08",
+    "example": "O yapmak istiyor, ben değil.",
+    "translation": "هو يريد أن يفعله، وليس أنا.",
+    "forms": [
+      {
+        "text": "onu",
+        "meaning": "إياه / إياها؛ وتأتي مفعولًا بمعنى ذلك"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "yapmak-compounds",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21,
+        57,
+        60
+      ]
+    }
+  },
+  {
+    "id": "diyet",
+    "word": "diyet",
+    "meaning": "حمية غذائية",
+    "kind": "اسم",
+    "lessons": [
+      "08",
+      "21"
+    ],
+    "firstLesson": "08",
+    "example": "Diyet yapmak istiyor.",
+    "translation": "يريد اتباع حمية.",
+    "forms": [
+      {
+        "text": "diyet yapmak",
+        "meaning": "اتباع حمية"
+      },
+      {
+        "text": "diyetteyim",
+        "meaning": "أنا أتّبع حمية"
+      },
+      {
+        "text": "diyetteyiz",
+        "meaning": "نحن نتّبع حمية"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "yapmak-compounds",
+      "location-endings"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21,
+        52,
+        53
+      ]
+    }
+  },
+  {
+    "id": "spor",
+    "word": "spor",
+    "meaning": "رياضة",
+    "kind": "اسم",
+    "lessons": [
+      "08"
+    ],
+    "firstLesson": "08",
+    "example": "Spor yapmak.",
+    "translation": "ممارسة الرياضة.",
+    "forms": [
+      {
+        "text": "spor yapmak",
+        "meaning": "أن يمارس الرياضة"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "yapmak-compounds"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "egzersiz",
+    "word": "egzersiz",
+    "meaning": "تمرين",
+    "kind": "اسم",
+    "lessons": [
+      "08"
+    ],
+    "firstLesson": "08",
+    "example": "Egzersiz yapmak.",
+    "translation": "أداء تمرين.",
+    "forms": [
+      {
+        "text": "egzersiz yapmak",
+        "meaning": "أن يؤدي تمرينًا"
+      }
+    ],
+    "note": "يذكر المصدر التمرين البدني والتمرين على الورق.",
+    "grammar": [
+      "third-person",
+      "yapmak-compounds"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "kritik",
+    "word": "kritik",
+    "meaning": "نقد في تركيب kritik yapmak",
+    "kind": "اسم",
+    "lessons": [
+      "08"
+    ],
+    "firstLesson": "08",
+    "example": "Kritik yapmak.",
+    "translation": "تقديم نقد.",
+    "forms": [
+      {
+        "text": "kritik yapmak",
+        "meaning": "أن يقدّم نقدًا"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "yapmak-compounds"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "check-in",
+    "word": "check-in",
+    "meaning": "تسجيل الدخول في تركيب مع yapmak",
+    "kind": "اسم",
+    "lessons": [
+      "08"
+    ],
+    "firstLesson": "08",
+    "example": "Şimdi check-in yapmak istiyorum.",
+    "translation": "أريد تسجيل الدخول الآن.",
+    "forms": [
+      {
+        "text": "check-in yapmak",
+        "meaning": "تسجيل الدخول"
+      }
+    ],
+    "note": "تعبير مستعار يرد بهذه الصورة في الدرس.",
+    "grammar": [
+      "third-person",
+      "yapmak-compounds"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "check-out",
+    "word": "check-out",
+    "meaning": "تسجيل الخروج في تركيب مع yapmak",
+    "kind": "اسم",
+    "lessons": [
+      "08"
+    ],
+    "firstLesson": "08",
+    "example": "Check-out yapmak.",
+    "translation": "تسجيل الخروج.",
+    "forms": [
+      {
+        "text": "check-out yapmak",
+        "meaning": "تسجيل الخروج"
+      }
+    ],
+    "grammar": [
+      "third-person",
+      "yapmak-compounds"
+    ],
+    "source": {
+      "pages": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "sandvic",
+    "word": "sandviç",
+    "meaning": "شطيرة / ساندويتش",
+    "kind": "اسم",
+    "lessons": [
+      "09"
+    ],
+    "firstLesson": "09",
+    "example": "Sandviç yemek istiyorum.",
+    "translation": "أريد أن آكل شطيرة.",
+    "forms": [],
+    "grammar": [
+      "yemek-roles",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "id": "pizza",
+    "word": "pizza",
+    "meaning": "بيتزا",
+    "kind": "اسم",
+    "lessons": [
+      "09",
+      "19"
+    ],
+    "firstLesson": "09",
+    "example": "Pizza yemek istiyorum.",
+    "translation": "أريد أن آكل البيتزا.",
+    "forms": [],
+    "grammar": [
+      "yemek-roles",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "id": "salata",
+    "word": "salata",
+    "meaning": "سلطة",
+    "kind": "اسم",
+    "lessons": [
+      "09",
+      "11"
+    ],
+    "firstLesson": "09",
+    "example": "O salata yemek istiyor.",
+    "translation": "هو يريد أن يأكل السلطة.",
+    "forms": [],
+    "grammar": [
+      "yemek-roles",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "id": "itmek",
+    "word": "itmek",
+    "meaning": "أن يدفع",
+    "kind": "فعل",
+    "lessons": [
+      "10"
+    ],
+    "firstLesson": "10",
+    "example": "İtiyorum.",
+    "translation": "أنا أدفعه.",
+    "forms": [
+      {
+        "text": "itiyorum",
+        "meaning": "أنا أدفعه"
+      }
+    ],
+    "note": "تبقى t في الحاضر، بخلاف gitmek في gidiyorum.",
+    "grammar": [
+      "present-basics",
+      "now-emphasis"
+    ],
+    "source": {
+      "pages": [
+        23,
+        24,
+        25
+      ]
+    }
+  },
+  {
+    "id": "beklemek",
+    "word": "beklemek",
+    "meaning": "أن ينتظر / يتوقع",
+    "kind": "فعل",
+    "lessons": [
+      "11",
+      "13",
+      "19",
+      "23"
+    ],
+    "firstLesson": "11",
+    "example": "Beni bekliyorsun.",
+    "translation": "أنت تنتظرني.",
+    "forms": [
+      {
+        "text": "bekliyor",
+        "meaning": "هو / هي ينتظر"
+      },
+      {
+        "text": "bekliyorum",
+        "meaning": "أنا أنتظر"
+      },
+      {
+        "text": "bekliyorsun",
+        "meaning": "أنت تنتظر / تتوقع"
+      },
+      {
+        "text": "bekliyoruz",
+        "meaning": "نحن ننتظر"
+      },
+      {
+        "text": "bekle",
+        "meaning": "انتظر: أمر مفرد غير رسمي"
+      },
+      {
+        "text": "bekliyorlar",
+        "meaning": "هم ينتظرون"
+      }
+    ],
+    "grammar": [
+      "present-basics",
+      "waiting-objects",
+      "yemek-roles",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        25,
+        26,
+        27,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "id": "beni",
+    "word": "beni",
+    "meaning": "إياي / ـني بوصف المتكلم مفعولًا",
+    "kind": "ضمير",
+    "lessons": [
+      "11",
+      "13",
+      "19",
+      "23"
+    ],
+    "firstLesson": "11",
+    "example": "Beni bekliyorsun.",
+    "translation": "أنت تنتظرني.",
+    "forms": [],
+    "note": "قارن ben للفاعل وbenden بمعنى «مني».",
+    "grammar": [
+      "present-basics",
+      "waiting-objects",
+      "yemek-roles"
+    ],
+    "source": {
+      "pages": [
+        25,
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "id": "benden",
+    "word": "benden",
+    "meaning": "مني",
+    "kind": "ضمير",
+    "lessons": [
+      "11",
+      "15"
+    ],
+    "firstLesson": "11",
+    "example": "Benden ne bekliyorsun?",
+    "translation": "ماذا تتوقع مني؟",
+    "forms": [],
+    "note": "من ben + den؛ ليست beni التي تقابل «إياي / ـني».",
+    "grammar": [
+      "present-basics",
+      "waiting-objects",
+      "yemek-roles"
+    ],
+    "source": {
+      "pages": [
+        25,
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "id": "makarna",
+    "word": "makarna",
+    "meaning": "معكرونة",
+    "kind": "اسم",
+    "lessons": [
+      "11"
+    ],
+    "firstLesson": "11",
+    "example": "Makarna yiyorum.",
+    "translation": "أنا آكل المعكرونة.",
+    "forms": [],
+    "grammar": [
+      "present-basics",
+      "waiting-objects",
+      "yemek-roles"
+    ],
+    "source": {
+      "pages": [
+        25,
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "id": "biz",
+    "word": "biz",
+    "meaning": "نحن",
+    "kind": "ضمير",
+    "lessons": [
+      "13",
+      "16",
+      "19",
+      "21",
+      "23",
+      "24"
+    ],
+    "firstLesson": "13",
+    "example": "Biz yorgunuz.",
+    "translation": "نحن متعبون.",
+    "forms": [],
+    "grammar": [
+      "we-endings",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        31,
+        32,
+        33
+      ]
+    }
+  },
+  {
+    "id": "seni",
+    "word": "seni",
+    "meaning": "إياك / ـك بوصف المخاطب مفعولًا",
+    "kind": "ضمير",
+    "lessons": [
+      "13",
+      "14",
+      "23"
+    ],
+    "firstLesson": "13",
+    "example": "Biz seni biliyoruz.",
+    "translation": "نحن نعرفك.",
+    "forms": [],
+    "note": "sen لصاحب الفعل، وseni لمن يقع عليه الفعل.",
+    "grammar": [
+      "we-endings",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        31,
+        32,
+        33
+      ]
+    }
+  },
+  {
+    "id": "bizi",
+    "word": "bizi",
+    "meaning": "إيانا / ـنا بوصفنا مفعولًا",
+    "kind": "ضمير",
+    "lessons": [
+      "13",
+      "14",
+      "19",
+      "23"
+    ],
+    "firstLesson": "13",
+    "example": "Sen bizi biliyorsun.",
+    "translation": "أنت تعرفنا.",
+    "forms": [],
+    "grammar": [
+      "we-endings",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        31,
+        32,
+        33
+      ]
+    }
+  },
+  {
+    "id": "bizden",
+    "word": "bizden",
+    "meaning": "منا",
+    "kind": "ضمير",
+    "lessons": [
+      "13"
+    ],
+    "firstLesson": "13",
+    "example": "Bizden ne bekliyorsun?",
+    "translation": "ماذا تتوقع منا؟",
+    "forms": [],
+    "grammar": [
+      "we-endings",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        31,
+        32,
+        33
+      ]
+    }
+  },
+  {
+    "id": "gormek",
+    "word": "görmek",
+    "meaning": "أن يرى",
+    "kind": "فعل",
+    "lessons": [
+      "14",
+      "15",
+      "19",
+      "23"
+    ],
+    "firstLesson": "14",
+    "example": "Seni görüyorum.",
+    "translation": "أنا أراك.",
+    "forms": [
+      {
+        "text": "görüyor",
+        "meaning": "هو / هي يرى"
+      },
+      {
+        "text": "görüyorum",
+        "meaning": "أنا أرى"
+      },
+      {
+        "text": "görüyorsun",
+        "meaning": "أنت ترى"
+      },
+      {
+        "text": "görüyoruz",
+        "meaning": "نحن نرى"
+      },
+      {
+        "text": "gör",
+        "meaning": "شاهد / انظر: أمر مفرد غير رسمي"
+      }
+    ],
+    "grammar": [
+      "four-way-harmony"
+    ],
+    "source": {
+      "pages": [
+        34,
+        35
+      ]
+    }
+  },
+  {
+    "id": "araba",
+    "word": "araba",
+    "meaning": "سيارة",
+    "kind": "اسم",
+    "lessons": [
+      "15",
+      "16",
+      "17"
+    ],
+    "firstLesson": "15",
+    "example": "Arabadan.",
+    "translation": "من السيارة.",
+    "forms": [
+      {
+        "text": "arabadan",
+        "meaning": "من السيارة"
+      },
+      {
+        "text": "arabada",
+        "meaning": "في السيارة"
+      },
+      {
+        "text": "arabadasın",
+        "meaning": "أنت في السيارة"
+      },
+      {
+        "text": "arabadayım",
+        "meaning": "أنا في السيارة"
+      },
+      {
+        "text": "arabadayız",
+        "meaning": "نحن في السيارة"
+      },
+      {
+        "text": "arabaya",
+        "meaning": "إلى السيارة"
+      }
+    ],
+    "grammar": [
+      "two-way-harmony",
+      "four-way-harmony"
+    ],
+    "source": {
+      "pages": [
+        35,
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "id": "gelmek",
+    "word": "gelmek",
+    "meaning": "أن يأتي",
+    "kind": "فعل",
+    "lessons": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "24"
+    ],
+    "firstLesson": "16",
+    "example": "Evden geliyoruz.",
+    "translation": "نحن نأتي من البيت.",
+    "forms": [
+      {
+        "text": "geliyor",
+        "meaning": "هو / هي يأتي"
+      },
+      {
+        "text": "geliyorum",
+        "meaning": "أنا آتٍ"
+      },
+      {
+        "text": "geliyorsun",
+        "meaning": "أنت تأتي"
+      },
+      {
+        "text": "geliyoruz",
+        "meaning": "نحن نأتي"
+      },
+      {
+        "text": "gel",
+        "meaning": "تعال: أمر مفرد غير رسمي"
+      },
+      {
+        "text": "gelme",
+        "meaning": "لا تأت"
+      }
+    ],
+    "grammar": [
+      "location-endings",
+      "additive-de"
+    ],
+    "source": {
+      "pages": [
+        38,
+        39,
+        40
+      ]
+    }
+  },
+  {
+    "id": "ev",
+    "word": "ev",
+    "meaning": "بيت / منزل",
+    "kind": "اسم",
+    "lessons": [
+      "16",
+      "17",
+      "22",
+      "24"
+    ],
+    "firstLesson": "16",
+    "example": "Evdeyim.",
+    "translation": "أنا في البيت.",
+    "forms": [
+      {
+        "text": "evden",
+        "meaning": "من البيت"
+      },
+      {
+        "text": "evde",
+        "meaning": "في البيت"
+      },
+      {
+        "text": "evdesin",
+        "meaning": "أنت في البيت"
+      },
+      {
+        "text": "evdeyim",
+        "meaning": "أنا في البيت"
+      },
+      {
+        "text": "evdeyiz",
+        "meaning": "نحن في البيت"
+      },
+      {
+        "text": "eve",
+        "meaning": "إلى البيت"
+      },
+      {
+        "text": "evler",
+        "meaning": "بيوت"
+      },
+      {
+        "text": "evlerden",
+        "meaning": "من البيوت"
+      },
+      {
+        "text": "evlerde",
+        "meaning": "في البيوت"
+      }
+    ],
+    "grammar": [
+      "location-endings",
+      "additive-de",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        38,
+        39,
+        40,
+        54
+      ]
+    }
+  },
+  {
+    "id": "de",
+    "word": "de / da",
+    "meaning": "أيضًا، عندما تكتب منفصلة",
+    "kind": "أداة",
+    "lessons": [
+      "16"
+    ],
+    "firstLesson": "16",
+    "example": "Ben de istiyorum.",
+    "translation": "أنا أيضًا أريد.",
+    "forms": [
+      {
+        "text": "de",
+        "meaning": "أيضًا: بعد مجموعة e"
+      },
+      {
+        "text": "da",
+        "meaning": "أيضًا: بعد مجموعة a"
+      }
+    ],
+    "note": "تختلف عن نهاية المكان المتصلة de/da؛ قارن araba da «السيارة أيضًا» وarabada «في السيارة».",
+    "grammar": [
+      "location-endings",
+      "additive-de"
+    ],
+    "source": {
+      "pages": [
+        38,
+        39,
+        40
+      ]
+    }
+  },
+  {
+    "id": "burada",
+    "word": "burada",
+    "meaning": "هنا / في هذا المكان",
+    "kind": "أداة",
+    "lessons": [
+      "17",
+      "18",
+      "22",
+      "25"
+    ],
+    "firstLesson": "17",
+    "example": "Buradayım.",
+    "translation": "أنا هنا.",
+    "forms": [
+      {
+        "text": "burda",
+        "meaning": "اختصار منطوق لـburada"
+      },
+      {
+        "text": "buradayım",
+        "meaning": "أنا هنا"
+      },
+      {
+        "text": "burdayım",
+        "meaning": "أنا هنا، بصورة مختصرة"
+      },
+      {
+        "text": "buradayız",
+        "meaning": "نحن هنا"
+      },
+      {
+        "text": "burdayız",
+        "meaning": "نحن هنا، بصورة مختصرة"
+      },
+      {
+        "text": "buradasın",
+        "meaning": "أنت هنا"
+      },
+      {
+        "text": "burdasın",
+        "meaning": "أنت هنا، بصورة مختصرة"
+      }
+    ],
+    "note": "المصدر يستعمل burda وما يبنى عليها كثيرًا؛ تُعرض الكتابة الكاملة هنا.",
+    "grammar": [
+      "location-endings",
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  {
+    "id": "buraya",
+    "word": "buraya",
+    "meaning": "إلى هنا / نحو هذا المكان",
+    "kind": "أداة",
+    "lessons": [
+      "17",
+      "18",
+      "19",
+      "25"
+    ],
+    "firstLesson": "17",
+    "example": "Buraya geliyor.",
+    "translation": "هو / هي يأتي إلى هنا.",
+    "forms": [],
+    "note": "اتجاه إلى المكان، بخلاف burada التي تدل على الوجود فيه.",
+    "grammar": [
+      "location-endings",
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  {
+    "id": "buradan",
+    "word": "buradan",
+    "meaning": "من هنا / من هذا المكان",
+    "kind": "أداة",
+    "lessons": [
+      "17",
+      "19",
+      "25"
+    ],
+    "firstLesson": "17",
+    "example": "Buradan git!",
+    "translation": "اذهب من هنا!",
+    "forms": [
+      {
+        "text": "burdan",
+        "meaning": "من هنا، اختصار منطوق"
+      }
+    ],
+    "note": "مثال الأمر يأتي في الدرس ١٩؛ وظيفة «من هنا» مقدمة في ١٧.",
+    "grammar": [
+      "location-endings",
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        43,
+        46
+      ]
+    }
+  },
+  {
+    "id": "nerede",
+    "word": "nerede",
+    "meaning": "أين؟ للسؤال عن مكان الوجود",
+    "kind": "أداة",
+    "lessons": [
+      "17",
+      "18",
+      "25"
+    ],
+    "firstLesson": "17",
+    "example": "Neredesin?",
+    "translation": "أين أنت؟",
+    "forms": [
+      {
+        "text": "nerde",
+        "meaning": "أين، اختصار منطوق"
+      },
+      {
+        "text": "neredesin",
+        "meaning": "أين أنت؟"
+      },
+      {
+        "text": "nerdesin",
+        "meaning": "أين أنت؟ بصيغة مختصرة"
+      }
+    ],
+    "grammar": [
+      "location-endings",
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  {
+    "id": "nereye",
+    "word": "nereye",
+    "meaning": "إلى أين؟",
+    "kind": "أداة",
+    "lessons": [
+      "17",
+      "18",
+      "25"
+    ],
+    "firstLesson": "17",
+    "example": "Nereye gidiyorsun?",
+    "translation": "إلى أين تذهب؟",
+    "forms": [],
+    "grammar": [
+      "location-endings",
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  {
+    "id": "nereden",
+    "word": "nereden",
+    "meaning": "من أين؟",
+    "kind": "أداة",
+    "lessons": [
+      "18",
+      "25"
+    ],
+    "firstLesson": "18",
+    "example": "Nereden geliyorsun?",
+    "translation": "من أين تأتي؟",
+    "forms": [
+      {
+        "text": "nerden",
+        "meaning": "من أين، اختصار منطوق"
+      }
+    ],
+    "grammar": [
+      "question-family"
+    ],
+    "source": {
+      "pages": [
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  {
+    "id": "zaman",
+    "word": "zaman",
+    "meaning": "وقت / زمن؛ ne zaman = متى",
+    "kind": "اسم",
+    "lessons": [
+      "18"
+    ],
+    "firstLesson": "18",
+    "example": "Ne zaman geliyorsun?",
+    "translation": "متى تأتي؟",
+    "forms": [
+      {
+        "text": "ne zaman",
+        "meaning": "متى؟"
+      }
+    ],
+    "grammar": [
+      "question-family"
+    ],
+    "source": {
+      "pages": [
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  {
+    "id": "ve",
+    "word": "ve",
+    "meaning": "و",
+    "kind": "أداة",
+    "lessons": [
+      "19"
+    ],
+    "firstLesson": "19",
+    "example": "Gel ve bizi gör!",
+    "translation": "تعال وشاهدنا!",
+    "forms": [],
+    "grammar": [
+      "imperative",
+      "verb-negation"
+    ],
+    "source": {
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ]
+    }
+  },
+  {
+    "id": "ac",
+    "word": "aç",
+    "meaning": "جائع",
+    "kind": "صفة",
+    "lessons": [
+      "19"
+    ],
+    "firstLesson": "19",
+    "example": "Açım.",
+    "translation": "أنا جائع.",
+    "forms": [
+      {
+        "text": "açım",
+        "meaning": "أنا جائع"
+      },
+      {
+        "text": "açız",
+        "meaning": "نحن جائعون"
+      }
+    ],
+    "note": "الصفة aç «جائع» تختلف وظيفةً عن فعل الأمر Aç! «افتح».",
+    "grammar": [
+      "imperative",
+      "verb-negation"
+    ],
+    "source": {
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ]
+    }
+  },
+  {
+    "id": "acmak",
+    "word": "açmak",
+    "meaning": "أن يفتح",
+    "kind": "فعل",
+    "lessons": [
+      "19"
+    ],
+    "firstLesson": "19",
+    "example": "Açmak istiyorum.",
+    "translation": "أريد أن أفتحه.",
+    "forms": [
+      {
+        "text": "aç",
+        "meaning": "افتح: أمر مفرد غير رسمي"
+      },
+      {
+        "text": "açma",
+        "meaning": "لا تفتح"
+      }
+    ],
+    "grammar": [
+      "imperative",
+      "verb-negation"
+    ],
+    "source": {
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ]
+    }
+  },
+  {
+    "id": "satin-almak",
+    "word": "satın almak",
+    "meaning": "أن يشتري",
+    "kind": "فعل",
+    "lessons": [
+      "19",
+      "20"
+    ],
+    "firstLesson": "19",
+    "example": "Satın alma!",
+    "translation": "لا تشتره!",
+    "forms": [
+      {
+        "text": "satın al",
+        "meaning": "اشتره: أمر مفرد غير رسمي"
+      },
+      {
+        "text": "satın alma",
+        "meaning": "لا تشتره"
+      }
+    ],
+    "note": "تركيب من كلمتين؛ يمكن أن يفيد almak وحده الشراء بحسب السياق.",
+    "grammar": [
+      "imperative",
+      "verb-negation"
+    ],
+    "source": {
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ]
+    }
+  },
+  {
+    "id": "satmak",
+    "word": "satmak",
+    "meaning": "أن يبيع",
+    "kind": "فعل",
+    "lessons": [
+      "20",
+      "24",
+      "25"
+    ],
+    "firstLesson": "20",
+    "example": "Satmak istemiyorum.",
+    "translation": "لا أريد أن أبيعه.",
+    "forms": [
+      {
+        "text": "satıyorum",
+        "meaning": "أنا أبيع"
+      },
+      {
+        "text": "satmıyorum",
+        "meaning": "أنا لا أبيع"
+      },
+      {
+        "text": "satıyoruz",
+        "meaning": "نحن نبيع"
+      },
+      {
+        "text": "satıyor",
+        "meaning": "هو / هي يبيع"
+      },
+      {
+        "text": "satıyorlar",
+        "meaning": "هم يبيعون"
+      }
+    ],
+    "grammar": [
+      "verb-negation",
+      "yemek-roles",
+      "waiting-objects",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        49,
+        50,
+        51,
+        59,
+        60
+      ]
+    }
+  },
+  {
+    "id": "cunku",
+    "word": "çünkü",
+    "meaning": "لأن",
+    "kind": "أداة",
+    "lessons": [
+      "21"
+    ],
+    "firstLesson": "21",
+    "example": "Çok yemek istemiyorum çünkü diyet yapıyorum.",
+    "translation": "لا أريد أن آكل كثيرًا لأنني أتّبع حمية.",
+    "forms": [],
+    "grammar": [
+      "reason-with-cunku"
+    ],
+    "source": {
+      "pages": [
+        51,
+        52,
+        53
+      ]
+    }
+  },
+  {
+    "id": "park",
+    "word": "park",
+    "meaning": "حديقة عامة",
+    "kind": "اسم",
+    "lessons": [
+      "21",
+      "22"
+    ],
+    "firstLesson": "21",
+    "example": "Parktayım.",
+    "translation": "أنا في الحديقة.",
+    "forms": [
+      {
+        "text": "parkta",
+        "meaning": "في الحديقة"
+      },
+      {
+        "text": "parktan",
+        "meaning": "من الحديقة"
+      },
+      {
+        "text": "parktayım",
+        "meaning": "أنا في الحديقة"
+      },
+      {
+        "text": "parktayız",
+        "meaning": "نحن في الحديقة"
+      },
+      {
+        "text": "parklar",
+        "meaning": "حدائق"
+      },
+      {
+        "text": "parklardan",
+        "meaning": "من الحدائق"
+      },
+      {
+        "text": "parklarda",
+        "meaning": "في الحدائق"
+      }
+    ],
+    "grammar": [
+      "location-endings",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        53,
+        54
+      ]
+    }
+  },
+  {
+    "id": "denemek",
+    "word": "denemek",
+    "meaning": "أن يحاول",
+    "kind": "فعل",
+    "lessons": [
+      "22"
+    ],
+    "firstLesson": "22",
+    "example": "Ben deniyorum ama o denemiyor.",
+    "translation": "أنا أحاول، لكنه لا يحاول.",
+    "forms": [
+      {
+        "text": "deniyorum",
+        "meaning": "أنا أحاول"
+      },
+      {
+        "text": "denemiyorum",
+        "meaning": "أنا لا أحاول"
+      },
+      {
+        "text": "denemiyor",
+        "meaning": "هو / هي لا يحاول"
+      },
+      {
+        "text": "denemiyorlar",
+        "meaning": "هم لا يحاولون"
+      }
+    ],
+    "grammar": [
+      "verb-negation",
+      "plural-lar-ler"
+    ],
+    "source": {
+      "pages": [
+        55
+      ]
+    }
+  },
+  {
+    "id": "onlar",
+    "word": "onlar",
+    "meaning": "هم / هنّ",
+    "kind": "ضمير",
+    "lessons": [
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "firstLesson": "22",
+    "example": "Buradayım ama onlar değil.",
+    "translation": "أنا هنا، لكنهم ليسوا هنا.",
+    "forms": [
+      {
+        "text": "onları",
+        "meaning": "إياهم / إياهنّ، صيغة المفعول"
+      }
+    ],
+    "grammar": [
+      "plural-lar-ler",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        55,
+        56,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "id": "orada",
+    "word": "orada",
+    "meaning": "هناك، في ذلك المكان",
+    "kind": "أداة",
+    "lessons": [
+      "25"
+    ],
+    "firstLesson": "25",
+    "example": "Orada.",
+    "translation": "هناك.",
+    "forms": [
+      {
+        "text": "orda",
+        "meaning": "هناك، اختصار منطوق"
+      }
+    ],
+    "grammar": [
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        61,
+        62
+      ]
+    }
+  },
+  {
+    "id": "oraya",
+    "word": "oraya",
+    "meaning": "إلى هناك، إلى ذلك المكان",
+    "kind": "أداة",
+    "lessons": [
+      "25"
+    ],
+    "firstLesson": "25",
+    "example": "Oraya gidiyoruz.",
+    "translation": "نحن ذاهبون إلى هناك.",
+    "forms": [],
+    "grammar": [
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        61,
+        62
+      ]
+    }
+  },
+  {
+    "id": "oradan",
+    "word": "oradan",
+    "meaning": "من هناك، من ذلك المكان",
+    "kind": "أداة",
+    "lessons": [
+      "25"
+    ],
+    "firstLesson": "25",
+    "example": "Oradan.",
+    "translation": "من هناك.",
+    "forms": [
+      {
+        "text": "ordan",
+        "meaning": "من هناك، اختصار منطوق"
+      }
+    ],
+    "grammar": [
+      "direction-place"
+    ],
+    "source": {
+      "pages": [
+        62
+      ]
+    }
+  }
+]

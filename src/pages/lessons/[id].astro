@@ -1,0 +1,82 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import LessonRail from '../../components/LessonRail.astro';
+import Sentence from '../../components/Sentence.astro';
+import Exercise from '../../components/Exercise.astro';
+import BidiText from '../../components/BidiText.astro';
+import { getLessons, getGrammar, getVocabulary, lessonUrl, arabic, TRANSCRIPT_URL } from '../../lib/course';
+export async function getStaticPaths() {
+  return (await getLessons()).map((lesson) => ({ params: { id: lesson.id }, props: { lesson } }));
+}
+const { lesson } = Astro.props;
+const { Content } = await render(lesson);
+const [lessons, rules, words] = await Promise.all([getLessons(), getGrammar(), getVocabulary()]);
+const index = lessons.findIndex((item) => item.id === lesson.id);
+const previous = lessons[index - 1];
+const next = lessons[index + 1];
+const relatedRules = rules.filter((item) => lesson.data.grammar.includes(item.id));
+const relatedWords = words.filter((item) => lesson.data.vocabulary.includes(item.id));
+---
+<Base title={'الدرس ' + arabic(lesson.data.number) + ': ' + lesson.data.title} description={lesson.data.description} lesson={lesson.id}>
+  <main id="main" class="page-shell">
+    <details class="mobile-index"><summary>فهرس عينة الدروس <Icon name="chevron" size={17} /></summary><LessonRail current={lesson.id} /></details>
+    <div class="reading-layout">
+      <div class="desktop-rail"><LessonRail current={lesson.id} /></div>
+      <article class="lesson-article">
+        <header class="lesson-heading">
+          <div class="lesson-heading-number" dir="ltr" aria-label={'الدرس ' + arabic(lesson.data.number)}>{lesson.id}</div>
+          <div><h1><BidiText text={lesson.data.title} /></h1><p class="article-lead"><BidiText text={lesson.data.description} /></p></div>
+        </header>
+        <div class="lesson-tools"><span><Icon name="clock" size={17} /> نحو {arabic(lesson.data.minutes)} دقائق للمراجعة</span><a href={lesson.data.audioUrl} target="_blank" rel="noopener noreferrer"><Icon name="sound" size={18} /> استمع للدرس الأصلي <Icon name="external" size={14} /></a></div>
+        <nav class="lesson-sections" aria-label="أقسام الدرس"><a href="#quick-heading">الخلاصة</a><a href="#lesson-explanation">الشرح</a><a href="#practice-heading">التدريب</a></nav>
+
+        <section class="quick-summary" aria-labelledby="quick-heading">
+          <div class="summary-heading"><span class="small-icon"><Icon name="leaf" size={22} /></span><h2 id="quick-heading">الفكرة في دقيقة</h2></div>
+          <ul>{lesson.data.summary.map((item) => <li><BidiText text={item} /></li>)}</ul>
+        </section>
+        {lesson.data.examples.length > 0 && <section class="source-examples" aria-labelledby="examples-heading">
+          <div class="section-heading compact-heading"><h2 id="examples-heading">هكذا تركّبت في الدرس</h2><span class="origin">أمثلة من المصدر</span></div>
+          {lesson.data.examples.map((example) => <Sentence {...example} />)}
+        </section>}
+
+        <details class="explanation" id="lesson-explanation">
+          <summary><span><strong>افهمها خطوة بخطوة</strong><small>افتح الشرح عندما تحتاج مراجعة أعمق</small></span><Icon name="chevron" size={21} /></summary>
+          <div class="prose"><Content /></div>
+        </details>
+
+        <section class="practice" aria-labelledby="practice-heading">
+          <div class="section-heading"><div><h2 id="practice-heading">فكّر، ثم اكشف</h2><p>خذ وقتك، وقل الإجابة قبل فتحها.</p></div><span class="practice-count">{arabic(lesson.data.exercises.length)} محاولات</span></div>
+          <div class="exercise-list">{lesson.data.exercises.map((exercise, i) => <Exercise exercise={exercise} index={i} />)}</div>
+        </section>
+
+        {relatedRules.length > 0 && <section class="related-section" aria-labelledby="related-rules"><h2 id="related-rules">قواعد هذا الدرس</h2><div class="chips">{relatedRules.map((rule) => <a href={'/grammar/' + rule.id + '/'}><Icon name="rules" size={15} /><span><BidiText text={rule.data.title} /></span></a>)}</div></section>}
+        {relatedWords.length > 0 && <section class="related-section" aria-labelledby="related-words"><div class="section-heading compact-heading"><h2 id="related-words">كلمات هذا الدرس</h2><a class="text-link" href={'/vocabulary/?lesson=' + lesson.id}>راجع معانيها <Icon name="arrow" size={15} /></a></div><div class="chips word-chips">{relatedWords.map((word) => <a href={'/vocabulary/#' + word.id} lang="tr" dir="ltr">{word.data.word}</a>)}</div></section>}
+
+        <div class="review-action"><button class="button primary js-only" type="button" data-review-toggle aria-pressed="false"><Icon name="check" size={19} /><span data-review-label>علّم الدرس: راجعته</span></button><p>علامة لنفسك؛ يمكنك تغييرها في أي وقت.</p></div>
+        <aside class="source-note"><strong>مرجع هذا الملخص</strong><p>الدرس {arabic(lesson.data.number)} من الدورة، وصفحات {lesson.data.source.pages.map(arabic).join('، ')} من <a href={TRANSCRIPT_URL + '#page=' + lesson.data.source.pages[0]} target="_blank" rel="noopener noreferrer">التفريغ الرسمي</a>. التمارين الموسومة «تدريب إضافي» من إعداد هذا الدفتر.</p></aside>
+        <nav class="lesson-pagination" aria-label="الدروس السابقة والتالية">
+          {previous ? <a href={lessonUrl(previous.id)}><small>{previous.data.number === lesson.data.number - 1 ? 'الدرس السابق' : 'درس سابق متاح'}</small><span><BidiText text={previous.data.title} /></span></a> : <span></span>}
+          {next ? <a class="next-lesson" href={lessonUrl(next.id)}><small>{next.data.number === lesson.data.number + 1 ? 'الدرس التالي' : 'درس آخر متاح'}</small><span><span><BidiText text={next.data.title} /></span> <Icon name="arrow" size={17} /></span></a> : <a class="next-lesson" href="/"><small>نهاية العينة</small><span>عد إلى فهرس الدروس <Icon name="arrow" size={17} /></span></a>}
+        </nav>
+      </article>
+    </div>
+  </main>
+</Base>
+
+<script>
+  const explanation = document.querySelector<HTMLDetailsElement>('#lesson-explanation');
+  const explanationLink = document.querySelector<HTMLAnchorElement>('.lesson-sections a[href="#lesson-explanation"]');
+
+  if (explanation && explanationLink) {
+    const openExplanation = () => { explanation.open = true; };
+    const openFromHash = () => {
+      if (window.location.hash === explanationLink.hash) openExplanation();
+    };
+
+    explanationLink.addEventListener('click', openExplanation);
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+  }
+</script>

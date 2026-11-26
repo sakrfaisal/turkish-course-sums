@@ -1,0 +1,20 @@
+---
+import { getCoverage } from '../lib/course';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { SOURCE_URL, TRANSCRIPT_URL } from '../lib/course';
+const coverage = await getCoverage();
+---
+<Base title="عن المحتوى والمصادر">
+  <main id="main" class="page-shell narrow-page">
+    <a class="back-link" href="/"><Icon name="arrow" size={16} /> عُد إلى الدروس</a>
+    <header class="reference-heading"><h1>استمع أولًا.<br />ثم رتّب ما فهمته.</h1><p class="article-lead">مراجعة عربية شخصية لدورة Introduction to Turkish من Language Transfer.</p></header>
+    <div class="prose">
+      <h2>نطاق الدفتر</h2><p>يضم الدفتر حاليًا {coverage} مع قواعدها وكلماتها وتمارينها. الدورة الأصلية تتكون من ٤٤ درسًا؛ تُضاف بقية الدروس بعد مراجعة المحتوى.</p>
+      <h2>المصادر</h2><ul><li><a href={SOURCE_URL} target="_blank" rel="noopener noreferrer">صفحة الدورة الأصلية</a>، من إعداد Mihalis Eleftheriou.</li><li><a href={TRANSCRIPT_URL} target="_blank" rel="noopener noreferrer">التفريغ الرسمي المنشور على موقع الدورة</a>، من إعداد متطوعين. تشير كل مراجعة إلى صفحاتها المرجعية.</li><li><a href="https://www.languagetransfer.org/faq" target="_blank" rel="noopener noreferrer">إرشادات Language Transfer</a> بشأن استخدام التفريغ للمراجعة واحتمال وجود أخطاء فيه.</li></ul>
+      <h2>ما الذي أُضيف هنا؟</h2><p>صغنا الشرح بالعربية، ورتّبنا القواعد والكلمات، وأضفنا بعض التوضيحات والتمارين. أمثلة الدورة وتمارينها موسومة «من الدرس» أو «من المصدر»، وما نركّبه للتدريب موسوم «تدريب إضافي». توضيحات المقارنة بالعربية تظهر بعنوان «توضيح إضافي».</p><p>هذه ملخصات شخصية مستقلة، مع روابط إلى التسجيلات في مصادرها الأصلية.</p>
+      <h2>كيف تراجع؟</h2><p>اقرأ الخلاصة لتستعيد الفكرة. افتح الشرح عند الحاجة، ثم حاول الإجابة بصوتك قبل كشف الحل. أثناء الاستماع للتسجيل نفسه، اتبع إرشادات المعلّم بشأن التوقّف والتفكير دون النظر إلى التفريغ.</p>
+      <h2>علامات المراجعة</h2><p>يُحفظ آخر درس فتحته وعلامة «راجعته» في متصفحك، دون حساب أو مزامنة. مسح بيانات الموقع أو استخدام نافذة خاصة قد يزيل هذا التقدم. يمكنك القراءة والتدريب حتى عندما يمنع المتصفح الحفظ.</p>
+    </div>
+  </main>
+</Base>

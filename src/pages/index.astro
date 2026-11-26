@@ -1,0 +1,37 @@
+---
+import { getCoverage } from '../lib/course';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import BidiText from '../components/BidiText.astro';
+import { getLessons, arabic, COURSE_SIZE, lessonUrl } from '../lib/course';
+const lessons = await getLessons();
+const coverage = await getCoverage();
+---
+<Base title="فهرس الدروس">
+  <main id="main" class="page-shell catalogue-page">
+    <header class="catalogue-heading">
+      <div>
+        <h1>فهرس الدروس</h1>
+        <p>اختر عنوان الدرس لفتح ملخصه وتدريباته في صفحة مستقلة.</p>
+      </div>
+      <span class="count-note">{arabic(lessons.length)} من {arabic(COURSE_SIZE)} درسًا</span>
+    </header>
+    <div class="catalogue-study-bar js-only">
+      <a class="text-link" href="/lessons/01/" data-resume-link><span data-resume-label>ابدأ بالدرس الأول</span><Icon name="arrow" size={17} /></a>
+      <div class="catalogue-progress"><span>راجعت <span data-review-count>٠</span> من {arabic(lessons.length)}</span><progress data-review-progress value="0" max={lessons.length} aria-label="تقدم مراجعة الدروس"></progress></div>
+    </div>
+    <ol class="catalogue-list" aria-label="فهرس دروس الدورة">
+      {lessons.map((lesson) => <li>
+        <a class="catalogue-row" href={lessonUrl(lesson.id)}>
+          <span class="catalogue-number" dir="ltr">{lesson.id}</span>
+          <h2><BidiText text={lesson.data.title} /></h2>
+          <span class="catalogue-status"><Icon name="check" size={15} /><span data-lesson-status={lesson.id}>جاهز للمراجعة</span></span>
+          <Icon name="arrow" size={20} />
+        </a>
+      </li>)}
+    </ol>
+    <div class="catalogue-footer">
+      <p>المتاح حاليًا {coverage}. تُضاف بقية الدروس هنا بنفس ترقيم الدورة الأصلية.</p>
+    </div>
+  </main>
+</Base>

@@ -1,0 +1,21 @@
+---
+import { getLessons, lessonUrl } from '../lib/course';
+import Icon from './Icon.astro';
+import BidiText from './BidiText.astro';
+const { current } = Astro.props;
+const lessons = await getLessons();
+---
+<aside class="lesson-rail">
+  <a class="back-link" href="/"><Icon name="arrow" size={16} /> كل الدروس</a>
+  <p class="rail-heading">في هذه العينة</p>
+  <ol class="rail-lessons">
+    {lessons.map((lesson) => <li>
+      <a href={lessonUrl(lesson.id)} aria-current={current === lesson.id ? 'page' : undefined}>
+        <span class="rail-number" dir="ltr">{lesson.id}</span>
+        <span><BidiText text={lesson.data.title} /></span>
+        <span class="review-dot" data-reviewed-dot={lesson.id} hidden><Icon name="check" size={14} /><span class="sr-only">راجعته</span></span>
+      </a>
+    </li>)}
+  </ol>
+  <div class="rail-note"><Icon name="leaf" size={21} /><p>خذ وقتك.<br />الفهم يسبق السرعة.</p></div>
+</aside>

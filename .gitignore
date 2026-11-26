@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.astro/
+.vercel/
+.playwright-cli/
+output/
+tmp/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Local planning and deployment verification notes
+/plan
+/plan-final.md
+/plan-review.md
+/docs/verification.md

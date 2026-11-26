@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.1.0
+
+First repository release of the Turkish Study Notebook.
+
+- Includes 25 Arabic lesson reviews, 28 grammar notes, and 76 vocabulary entries with links to the original course.
+- Includes sentence breakdowns, exercises with explanations, bilingual vocabulary search, lesson filters, and local review progress.
+- Includes light, dark, and system themes, plus automated checks for content references and static links.
+- Adds English setup documentation, desktop and mobile screenshots, and an MIT license for the application code and technical documentation.
+
+## Before the first repository release
+
+- **November 14, 2026** — The initial live pilot covered tracks 1–4 with lesson navigation, vocabulary search, and exercises.
+- **November 15–16, 2026** — Coverage expanded through track 20. The lesson 12 exercise clarified when to include `şimdi`. The reading theme gained light, dark, and system modes.
+- **Tracks 21–25** — The next content batches added consonant harmony, plural forms, and more examples of demonstratives and location. The [source review](docs/source-review.md) records the transcript boundaries and editorial decisions.
