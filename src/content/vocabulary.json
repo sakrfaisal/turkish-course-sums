@@ -147,22 +147,33 @@
       "13",
       "16",
       "22",
-      "23"
+      "23",
+      "29",
+      "30"
     ],
     "example": "Ben profesyonelim.",
     "translation": "أنا محترف، مع توكيد «أنا».",
     "note": "قد يُحذف الضمير عندما تدل النهاية على المتكلم؛ نذكره للتوكيد أو المقابلة.",
     "grammar": [
-      "pronouns"
+      "pronouns",
+      "dative-pronouns"
     ],
     "firstLesson": "02",
-    "forms": [],
+    "forms": [
+      {
+        "text": "benden",
+        "meaning": "منّي"
+      }
+    ],
     "source": {
       "pages": [
         4,
         5,
         8,
-        10
+        10,
+        69,
+        71,
+        72
       ]
     }
   },
@@ -202,26 +213,40 @@
     "kind": "صفة",
     "lessons": [
       "02",
-      "03"
+      "03",
+      "28",
+      "30"
     ],
     "example": "Çok komik değilim.",
     "translation": "لست مضحكًا جدًا.",
     "grammar": [
       "personal-endings",
       "intensity",
-      "negation"
+      "negation",
+      "consonant-softening"
     ],
     "firstLesson": "02",
     "forms": [
       {
         "text": "komiksin",
         "meaning": "أنت مضحك"
+      },
+      {
+        "text": "komiğim",
+        "meaning": "أنا مضحك"
+      },
+      {
+        "text": "komiğiz",
+        "meaning": "نحن مضحكون"
       }
     ],
     "source": {
       "pages": [
         5,
-        7
+        7,
+        67,
+        68,
+        71
       ]
     }
   },
@@ -342,19 +367,22 @@
       "05",
       "06",
       "13",
-      "23"
+      "23",
+      "29"
     ],
     "example": "Sen aktifsin.",
     "translation": "أنت نشيط، مع توكيد «أنت».",
     "grammar": [
-      "pronouns"
+      "pronouns",
+      "dative-pronouns"
     ],
     "firstLesson": "03",
     "forms": [],
     "source": {
       "pages": [
         7,
-        10
+        10,
+        69
       ]
     }
   },
@@ -559,7 +587,8 @@
       "06",
       "07",
       "13",
-      "21"
+      "21",
+      "26"
     ],
     "example": "Çok yorgun değilim.",
     "translation": "لست متعبًا جدًا.",
@@ -567,7 +596,8 @@
       "personal-endings",
       "vowel-harmony",
       "negation",
-      "intensity"
+      "intensity",
+      "plural-lar-ler"
     ],
     "firstLesson": "04",
     "forms": [
@@ -582,12 +612,17 @@
       {
         "text": "yorgunuz",
         "meaning": "نحن متعبون"
+      },
+      {
+        "text": "yorgunlar",
+        "meaning": "هم متعبون"
       }
     ],
     "source": {
       "pages": [
         10,
-        11
+        11,
+        64
       ]
     }
   },
@@ -599,13 +634,15 @@
     "example": "Okuyorsun.",
     "translation": "أنت تقرأ.",
     "grammar": [
-      "present-reading"
+      "present-reading",
+      "verb-negation"
     ],
     "lessons": [
       "12",
       "15",
       "19",
-      "20"
+      "20",
+      "26"
     ],
     "firstLesson": "12",
     "forms": [
@@ -624,11 +661,16 @@
       {
         "text": "okuma",
         "meaning": "لا تقرأ"
+      },
+      {
+        "text": "okumuyorum",
+        "meaning": "أنا لا أقرأ"
       }
     ],
     "source": {
       "pages": [
-        28
+        28,
+        65
       ]
     }
   },
@@ -675,7 +717,11 @@
     "translation": "ماذا تريد أن تفعل؟",
     "grammar": [
       "present-reading",
-      "dotless-harmony"
+      "dotless-harmony",
+      "yapmak-compounds",
+      "verb-negation",
+      "consonant-softening",
+      "future-tense"
     ],
     "lessons": [
       "08",
@@ -683,7 +729,10 @@
       "12",
       "15",
       "19",
-      "21"
+      "21",
+      "26",
+      "28",
+      "30"
     ],
     "firstLesson": "08",
     "forms": [
@@ -706,13 +755,36 @@
       {
         "text": "yapma",
         "meaning": "لا تفعل"
+      },
+      {
+        "text": "yapmıyorum",
+        "meaning": "أنا لا أفعل"
+      },
+      {
+        "text": "yapacak",
+        "meaning": "هو / هي سيفعل"
+      },
+      {
+        "text": "yapacağım",
+        "meaning": "سأفعل"
+      },
+      {
+        "text": "yapacaklar",
+        "meaning": "هم سيفعلون"
+      },
+      {
+        "text": "yapacağız",
+        "meaning": "سنفعل"
       }
     ],
     "source": {
       "pages": [
         19,
         20,
-        21
+        21,
+        63,
+        66,
+        71
       ]
     }
   },
@@ -909,7 +981,8 @@
     "translation": "أريد أن أشتريه / آخذه.",
     "grammar": [
       "present-reading",
-      "plural-lar-ler"
+      "plural-lar-ler",
+      "future-tense"
     ],
     "lessons": [
       "05",
@@ -927,7 +1000,11 @@
       "21",
       "22",
       "23",
-      "24"
+      "24",
+      "27",
+      "28",
+      "29",
+      "30"
     ],
     "firstLesson": "05",
     "forms": [
@@ -954,6 +1031,10 @@
       {
         "text": "istiyorlar",
         "meaning": "هم يريدون"
+      },
+      {
+        "text": "isteyecek",
+        "meaning": "هو / هي سيريد"
       }
     ],
     "source": {
@@ -962,7 +1043,10 @@
         12,
         13,
         14,
-        55
+        55,
+        65,
+        69,
+        72
       ]
     }
   },
@@ -1051,7 +1135,11 @@
       "20",
       "23",
       "24",
-      "25"
+      "25",
+      "26",
+      "28",
+      "29",
+      "30"
     ],
     "firstLesson": "06",
     "example": "Bu akşam almak istiyorum.",
@@ -1084,7 +1172,10 @@
         16,
         60,
         61,
-        62
+        62,
+        63,
+        67,
+        70
       ]
     }
   },
@@ -1102,7 +1193,8 @@
       "13",
       "14",
       "23",
-      "24"
+      "24",
+      "26"
     ],
     "firstLesson": "06",
     "example": "Bu akşam boşum ama sen değilsin.",
@@ -1121,7 +1213,8 @@
       "pages": [
         14,
         15,
-        16
+        16,
+        63
       ]
     }
   },
@@ -1214,7 +1307,9 @@
       "19",
       "20",
       "22",
-      "25"
+      "25",
+      "26",
+      "28"
     ],
     "firstLesson": "07",
     "example": "Bu akşam gitmek istiyorum.",
@@ -1257,7 +1352,8 @@
     "grammar": [
       "infinitive-harmony",
       "want-infinitive",
-      "plural-lar-ler"
+      "plural-lar-ler",
+      "consonant-softening"
     ],
     "source": {
       "pages": [
@@ -1265,7 +1361,9 @@
         17,
         18,
         55,
-        62
+        62,
+        64,
+        66
       ]
     }
   },
@@ -1281,7 +1379,10 @@
       "22",
       "23",
       "24",
-      "25"
+      "25",
+      "26",
+      "27",
+      "29"
     ],
     "firstLesson": "08",
     "example": "O yapmak istiyor, ben değil.",
@@ -1290,12 +1391,17 @@
       {
         "text": "onu",
         "meaning": "إياه / إياها؛ وتأتي مفعولًا بمعنى ذلك"
+      },
+      {
+        "text": "ona",
+        "meaning": "إليه / إليها: المتلقي"
       }
     ],
     "grammar": [
       "third-person",
       "yapmak-compounds",
-      "waiting-objects"
+      "waiting-objects",
+      "dative-pronouns"
     ],
     "source": {
       "pages": [
@@ -1303,7 +1409,9 @@
         20,
         21,
         57,
-        60
+        60,
+        65,
+        68
       ]
     }
   },
@@ -1354,7 +1462,8 @@
     "meaning": "رياضة",
     "kind": "اسم",
     "lessons": [
-      "08"
+      "08",
+      "26"
     ],
     "firstLesson": "08",
     "example": "Spor yapmak.",
@@ -1373,7 +1482,8 @@
       "pages": [
         19,
         20,
-        21
+        21,
+        63
       ]
     }
   },
@@ -1472,7 +1582,9 @@
     "meaning": "تسجيل الخروج في تركيب مع yapmak",
     "kind": "اسم",
     "lessons": [
-      "08"
+      "08",
+      "26",
+      "30"
     ],
     "firstLesson": "08",
     "example": "Check-out yapmak.",
@@ -1481,17 +1593,24 @@
       {
         "text": "check-out yapmak",
         "meaning": "تسجيل الخروج"
+      },
+      {
+        "text": "check-out yapacaksın",
+        "meaning": "ستسجّل المغادرة"
       }
     ],
     "grammar": [
       "third-person",
-      "yapmak-compounds"
+      "yapmak-compounds",
+      "future-tense"
     ],
     "source": {
       "pages": [
         19,
         20,
-        21
+        21,
+        63,
+        71
       ]
     }
   },
@@ -1575,7 +1694,8 @@
     "meaning": "أن يدفع",
     "kind": "فعل",
     "lessons": [
-      "10"
+      "10",
+      "28"
     ],
     "firstLesson": "10",
     "example": "İtiyorum.",
@@ -1589,13 +1709,16 @@
     "note": "تبقى t في الحاضر، بخلاف gitmek في gidiyorum.",
     "grammar": [
       "present-basics",
-      "now-emphasis"
+      "now-emphasis",
+      "consonant-softening"
     ],
     "source": {
       "pages": [
         23,
         24,
-        25
+        25,
+        66,
+        67
       ]
     }
   },
@@ -1747,7 +1870,8 @@
       "19",
       "21",
       "23",
-      "24"
+      "24",
+      "29"
     ],
     "firstLesson": "13",
     "example": "Biz yorgunuz.",
@@ -1755,13 +1879,16 @@
     "forms": [],
     "grammar": [
       "we-endings",
-      "waiting-objects"
+      "waiting-objects",
+      "dative-pronouns"
     ],
     "source": {
       "pages": [
         31,
         32,
-        33
+        33,
+        68,
+        69
       ]
     }
   },
@@ -1950,7 +2077,8 @@
       "17",
       "18",
       "19",
-      "24"
+      "24",
+      "29"
     ],
     "firstLesson": "16",
     "example": "Evden geliyoruz.",
@@ -1983,13 +2111,15 @@
     ],
     "grammar": [
       "location-endings",
-      "additive-de"
+      "additive-de",
+      "dative-pronouns"
     ],
     "source": {
       "pages": [
         38,
         39,
-        40
+        40,
+        69
       ]
     }
   },
@@ -2317,7 +2447,8 @@
     "meaning": "وقت / زمن؛ ne zaman = متى",
     "kind": "اسم",
     "lessons": [
-      "18"
+      "18",
+      "30"
     ],
     "firstLesson": "18",
     "example": "Ne zaman geliyorsun?",
@@ -2329,13 +2460,15 @@
       }
     ],
     "grammar": [
-      "question-family"
+      "question-family",
+      "future-tense"
     ],
     "source": {
       "pages": [
         44,
         45,
-        46
+        46,
+        71
       ]
     }
   },
@@ -2477,7 +2610,8 @@
     "lessons": [
       "20",
       "24",
-      "25"
+      "25",
+      "29"
     ],
     "firstLesson": "20",
     "example": "Satmak istemiyorum.",
@@ -2508,7 +2642,8 @@
       "verb-negation",
       "yemek-roles",
       "waiting-objects",
-      "plural-lar-ler"
+      "plural-lar-ler",
+      "dative-pronouns"
     ],
     "source": {
       "pages": [
@@ -2516,7 +2651,9 @@
         50,
         51,
         59,
-        60
+        60,
+        68,
+        69
       ]
     }
   },
@@ -2526,7 +2663,8 @@
     "meaning": "لأن",
     "kind": "أداة",
     "lessons": [
-      "21"
+      "21",
+      "26"
     ],
     "firstLesson": "21",
     "example": "Çok yemek istemiyorum çünkü diyet yapıyorum.",
@@ -2539,7 +2677,8 @@
       "pages": [
         51,
         52,
-        53
+        53,
+        64
       ]
     }
   },
@@ -2644,7 +2783,9 @@
       "22",
       "23",
       "24",
-      "25"
+      "25",
+      "27",
+      "29"
     ],
     "firstLesson": "22",
     "example": "Buradayım ama onlar değil.",
@@ -2653,18 +2794,25 @@
       {
         "text": "onları",
         "meaning": "إياهم / إياهنّ، صيغة المفعول"
+      },
+      {
+        "text": "onlara",
+        "meaning": "إليهم / إليهنّ: المتلقي"
       }
     ],
     "grammar": [
       "plural-lar-ler",
-      "waiting-objects"
+      "waiting-objects",
+      "dative-pronouns"
     ],
     "source": {
       "pages": [
         55,
         56,
         58,
-        59
+        59,
+        66,
+        69
       ]
     }
   },
@@ -2740,6 +2888,607 @@
     "source": {
       "pages": [
         62
+      ]
+    }
+  },
+  {
+    "id": "etmek",
+    "word": "etmek",
+    "meaning": "أن يفعل، فعل مساعد في تراكيب يتحدد معناها بالكلمة السابقة",
+    "kind": "فعل",
+    "lessons": [
+      "26",
+      "27",
+      "28"
+    ],
+    "firstLesson": "26",
+    "example": "Park ediyorum.",
+    "translation": "أنا أركن السيارة.",
+    "forms": [
+      {
+        "text": "ediyor",
+        "meaning": "صيغة الغائب في الحاضر المثبت"
+      },
+      {
+        "text": "ediyorum",
+        "meaning": "صيغة المتكلم في الحاضر المثبت"
+      },
+      {
+        "text": "etmiyorlar",
+        "meaning": "صيغة الغائب الجمع في الحاضر المنفي"
+      }
+    ],
+    "grammar": [
+      "etmek-compounds",
+      "verb-negation",
+      "consonant-softening"
+    ],
+    "source": {
+      "pages": [
+        63,
+        64,
+        65,
+        66
+      ]
+    }
+  },
+  {
+    "id": "organize-etmek",
+    "word": "organize etmek",
+    "meaning": "أن ينظّم",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "organize etmek",
+    "translation": "أن ينظّم",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "dans-etmek",
+    "word": "dans etmek",
+    "meaning": "أن يرقص",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "Dans etmiyorlar çünkü yorgunlar.",
+    "translation": "هم لا يرقصون لأنهم متعبون.",
+    "forms": [
+      {
+        "text": "dans ediyor",
+        "meaning": "هو / هي يرقص"
+      },
+      {
+        "text": "dans ediyorlar",
+        "meaning": "هم يرقصون"
+      },
+      {
+        "text": "dans etmiyorlar",
+        "meaning": "هم لا يرقصون"
+      }
+    ],
+    "grammar": [
+      "etmek-compounds",
+      "verb-negation",
+      "reason-with-cunku"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "aktive-etmek",
+    "word": "aktive etmek",
+    "meaning": "أن يفعّل",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "aktive etmek",
+    "translation": "أن يفعّل",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "telefon-etmek",
+    "word": "telefon etmek",
+    "meaning": "أن يتصل هاتفيًا",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "telefon etmek",
+    "translation": "أن يتصل هاتفيًا",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "park-etmek",
+    "word": "park etmek",
+    "meaning": "أن يركن السيارة",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "Park ediyorum.",
+    "translation": "أنا أركن السيارة.",
+    "forms": [
+      {
+        "text": "park ediyorum",
+        "meaning": "أنا أركن السيارة"
+      },
+      {
+        "text": "park ediyor",
+        "meaning": "هو / هي يركن السيارة"
+      }
+    ],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "idealize-etmek",
+    "word": "idealize etmek",
+    "meaning": "أن يرى شخصًا أو شيئًا بصورة مثالية",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "Onu idealize ediyor.",
+    "translation": "هو يراها بصورة مثالية، أو هي تراه بصورة مثالية بحسب السياق.",
+    "forms": [
+      {
+        "text": "idealize ediyor",
+        "meaning": "يرى بصورة مثالية، صيغة الغائب المفرد"
+      }
+    ],
+    "grammar": [
+      "etmek-compounds",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        64,
+        65
+      ]
+    }
+  },
+  {
+    "id": "tolere-etmek",
+    "word": "tolere etmek",
+    "meaning": "أن يتحمّل أو يتقبّل",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "tolere etmek",
+    "translation": "أن يتحمّل أو يتقبّل",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "kontrol-etmek",
+    "word": "kontrol etmek",
+    "meaning": "أن يفحص أو يراقب أو يتحكّم، بحسب السياق",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "kontrol etmek",
+    "translation": "أن يفحص أو يراقب أو يتحكّم، بحسب السياق",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "elimine-etmek",
+    "word": "elimine etmek",
+    "meaning": "أن يستبعد",
+    "kind": "فعل",
+    "lessons": [
+      "26"
+    ],
+    "firstLesson": "26",
+    "example": "elimine etmek",
+    "translation": "أن يستبعد",
+    "forms": [],
+    "grammar": [
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "tesekkurler",
+    "word": "teşekkürler",
+    "meaning": "شكرًا",
+    "kind": "اسم",
+    "lessons": [
+      "27"
+    ],
+    "firstLesson": "27",
+    "example": "Teşekkürler!",
+    "translation": "شكرًا!",
+    "forms": [
+      {
+        "text": "teşekkür",
+        "meaning": "شكر"
+      }
+    ],
+    "note": "تحتوي على لاحقة الجمع ler؛ وteşekkür etmek = أن يشكر.",
+    "grammar": [
+      "plural-lar-ler",
+      "etmek-compounds"
+    ],
+    "source": {
+      "pages": [
+        65
+      ]
+    }
+  },
+  {
+    "id": "tesekkur-etmek",
+    "word": "teşekkür etmek",
+    "meaning": "أن يشكر",
+    "kind": "فعل",
+    "lessons": [
+      "27"
+    ],
+    "firstLesson": "27",
+    "example": "Ona teşekkür etmek istiyorum.",
+    "translation": "أريد أن أشكره.",
+    "forms": [
+      {
+        "text": "teşekkür ediyorum",
+        "meaning": "أنا أشكر"
+      },
+      {
+        "text": "teşekkür etmek istiyorum",
+        "meaning": "أريد أن أشكر"
+      }
+    ],
+    "note": "يأخذ المتلقي بصيغة «إلى»: ona / onlara teşekkür etmek.",
+    "grammar": [
+      "etmek-compounds",
+      "dative-pronouns",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        65,
+        66
+      ]
+    }
+  },
+  {
+    "id": "ona",
+    "word": "ona",
+    "meaning": "إليه / إليها",
+    "kind": "ضمير",
+    "lessons": [
+      "27",
+      "29"
+    ],
+    "firstLesson": "27",
+    "example": "Ona teşekkür etmek istiyorum.",
+    "translation": "أريد أن أشكره / أن أشكرها.",
+    "forms": [
+      {
+        "text": "o",
+        "meaning": "هو / هي"
+      },
+      {
+        "text": "onu",
+        "meaning": "إياه / إياها: المفعول"
+      }
+    ],
+    "note": "صيغة «إلى» مع الغائب؛ n للوصل ثم a. لا تخلطها بـonu.",
+    "grammar": [
+      "dative-pronouns",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        65,
+        68
+      ]
+    }
+  },
+  {
+    "id": "onlara",
+    "word": "onlara",
+    "meaning": "إليهم / إليهنّ",
+    "kind": "ضمير",
+    "lessons": [
+      "27",
+      "29"
+    ],
+    "firstLesson": "27",
+    "example": "Onlara teşekkür etmek istiyorum.",
+    "translation": "أريد أن أشكرهم.",
+    "forms": [
+      {
+        "text": "onlar",
+        "meaning": "هم / هنّ"
+      },
+      {
+        "text": "onları",
+        "meaning": "إياهم / إياهنّ: المفعول"
+      }
+    ],
+    "note": "onlar + a؛ وتأتي بعدها صيغة المفعول في ترتيب الجملة.",
+    "grammar": [
+      "dative-pronouns",
+      "plural-lar-ler",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        66,
+        69
+      ]
+    }
+  },
+  {
+    "id": "tatmak",
+    "word": "tatmak",
+    "meaning": "أن يتذوق",
+    "kind": "فعل",
+    "lessons": [
+      "28"
+    ],
+    "firstLesson": "28",
+    "example": "Bunu tatmak istiyorum.",
+    "translation": "أريد أن أتذوق هذا.",
+    "forms": [
+      {
+        "text": "tadıyorum",
+        "meaning": "أنا أتذوق"
+      },
+      {
+        "text": "tadıyor",
+        "meaning": "هو / هي يتذوق"
+      }
+    ],
+    "note": "t تتحول إلى d في الحاضر: tatmak → tadıyorum.",
+    "grammar": [
+      "consonant-softening",
+      "want-infinitive",
+      "waiting-objects"
+    ],
+    "source": {
+      "pages": [
+        67
+      ]
+    }
+  },
+  {
+    "id": "atmak",
+    "word": "atmak",
+    "meaning": "أن يرمي",
+    "kind": "فعل",
+    "lessons": [
+      "28"
+    ],
+    "firstLesson": "28",
+    "example": "Atıyorum.",
+    "translation": "أنا أرمي.",
+    "forms": [
+      {
+        "text": "atıyorum",
+        "meaning": "أنا أرمي"
+      }
+    ],
+    "note": "تبقى t، بخلاف tatmak.",
+    "grammar": [
+      "consonant-softening",
+      "present-basics"
+    ],
+    "source": {
+      "pages": [
+        67
+      ]
+    }
+  },
+  {
+    "id": "vermek",
+    "word": "vermek",
+    "meaning": "أن يعطي",
+    "kind": "فعل",
+    "lessons": [
+      "29",
+      "30"
+    ],
+    "firstLesson": "29",
+    "example": "Bunu sana veriyorum.",
+    "translation": "أنا أعطيك هذا.",
+    "forms": [
+      {
+        "text": "veriyorum",
+        "meaning": "أنا أعطي"
+      },
+      {
+        "text": "vermiyorum",
+        "meaning": "أنا لا أعطي"
+      },
+      {
+        "text": "ver",
+        "meaning": "أعطِ: أمر"
+      },
+      {
+        "text": "vereceğim",
+        "meaning": "سأعطي"
+      },
+      {
+        "text": "verecek",
+        "meaning": "هو / هي سيعطي"
+      },
+      {
+        "text": "verecekler",
+        "meaning": "هم سيعطون"
+      }
+    ],
+    "grammar": [
+      "dative-pronouns",
+      "imperative",
+      "future-tense",
+      "verb-negation"
+    ],
+    "source": {
+      "pages": [
+        68,
+        69,
+        70,
+        71
+      ]
+    }
+  },
+  {
+    "id": "bana",
+    "word": "bana",
+    "meaning": "إليّ",
+    "kind": "ضمير",
+    "lessons": [
+      "29"
+    ],
+    "firstLesson": "29",
+    "example": "Bana ver!",
+    "translation": "أعطني إياه!",
+    "forms": [
+      {
+        "text": "ben",
+        "meaning": "أنا"
+      },
+      {
+        "text": "beni",
+        "meaning": "إياي / ـني: المفعول"
+      }
+    ],
+    "note": "صيغة غير قاعدية؛ لا تقل bene.",
+    "grammar": [
+      "dative-pronouns",
+      "imperative"
+    ],
+    "source": {
+      "pages": [
+        69
+      ]
+    }
+  },
+  {
+    "id": "sana",
+    "word": "sana",
+    "meaning": "إليك",
+    "kind": "ضمير",
+    "lessons": [
+      "29"
+    ],
+    "firstLesson": "29",
+    "example": "Sana satmak istiyorum.",
+    "translation": "أريد أن أبيعه لك.",
+    "forms": [
+      {
+        "text": "sen",
+        "meaning": "أنت"
+      },
+      {
+        "text": "seni",
+        "meaning": "إياك / ـك: المفعول"
+      }
+    ],
+    "note": "صيغة غير قاعدية؛ لا تقل sene.",
+    "grammar": [
+      "dative-pronouns"
+    ],
+    "source": {
+      "pages": [
+        69
+      ]
+    }
+  },
+  {
+    "id": "bize",
+    "word": "bize",
+    "meaning": "إلينا",
+    "kind": "ضمير",
+    "lessons": [
+      "29"
+    ],
+    "firstLesson": "29",
+    "example": "Bize veriyorlar.",
+    "translation": "هم يعطوننا إياه.",
+    "forms": [
+      {
+        "text": "biz",
+        "meaning": "نحن"
+      },
+      {
+        "text": "bizi",
+        "meaning": "إيانا / ـنا: المفعول"
+      }
+    ],
+    "note": "biz + e؛ ويأتي المتلقي قبل الفعل.",
+    "grammar": [
+      "dative-pronouns"
+    ],
+    "source": {
+      "pages": [
+        68,
+        69
       ]
     }
   }

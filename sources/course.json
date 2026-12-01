@@ -28,9 +28,97 @@
     22,
     23,
     24,
-    25
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
   ],
   "lessons": {
+    "01": {
+      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-3",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    "02": {
+      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-2",
+      "pages": [
+        4,
+        5,
+        6
+      ]
+    },
+    "03": {
+      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-1",
+      "pages": [
+        6,
+        7,
+        8
+      ]
+    },
+    "04": {
+      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "boundary": "Only the first line of page 11 belongs to track 04; track 05 begins immediately afterwards."
+    },
+    "05": {
+      "audioUrl": "https://www.youtube.com/watch?v=QDINJOybI58",
+      "pages": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "boundary": "Track 5 starts on PDF page 11; its last page is 14. Track 6 starts on PDF page 14; exclude its content.",
+      "verifiedTitle": "Introduction to Turkish, Track 5 - Language Transfer, The Thinking Method"
+    },
+    "06": {
+      "audioUrl": "https://www.youtube.com/watch?v=42cu3wSXOzg",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "boundary": "Track 6 starts on PDF page 14; its last page is 16. Track 7 starts on PDF page 16; exclude its content.",
+      "verifiedTitle": "Introduction to Turkish, Track 6 - Language Transfer, The Thinking Method"
+    },
+    "07": {
+      "audioUrl": "https://www.youtube.com/watch?v=Bfl52g4Vjsk",
+      "pages": [
+        16,
+        17,
+        18
+      ],
+      "boundary": "Track 7 starts on PDF page 16; its last page is 18. Track 8 starts on PDF page 19; exclude its content.",
+      "verifiedTitle": "Introduction to Turkish, Track 7 - Language Transfer, The Thinking Method"
+    },
+    "08": {
+      "audioUrl": "https://www.youtube.com/watch?v=s6wKRDw8_40",
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "boundary": "Track 8 starts on PDF page 19; its last page is 21. Track 9 starts on PDF page 21; exclude its content.",
+      "verifiedTitle": "Introduction to Turkish, Track 8 - Language Transfer, The Thinking Method"
+    },
+    "09": {
+      "audioUrl": "https://www.youtube.com/watch?v=bZtUxontf9Y",
+      "pages": [
+        21,
+        22,
+        23
+      ],
+      "boundary": "Track 9 starts on PDF page 21; its last page is 23. Track 10 starts on PDF page 23; exclude its content.",
+      "verifiedTitle": "Introduction to Turkish, Track 9 - Language Transfer, The Thinking Method"
+    },
     "10": {
       "audioUrl": "https://www.youtube.com/watch?v=gAuwn7rUXAI",
       "pages": [
@@ -194,88 +282,54 @@
       "boundary": "Track 25 starts on PDF page 61 and ends after Turistler nerde on page 63, before Track 26.",
       "verifiedTitle": "Introduction to Turkish, Track 25 - Language Transfer, The Thinking Method"
     },
-    "01": {
-      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-3",
+    "26": {
+      "audioUrl": "https://www.youtube.com/watch?v=A3-jegBtOe0",
       "pages": [
-        2,
-        3
-      ]
-    },
-    "02": {
-      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-2",
-      "pages": [
-        4,
-        5,
-        6
-      ]
-    },
-    "03": {
-      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish-1",
-      "pages": [
-        6,
-        7,
-        8
-      ]
-    },
-    "04": {
-      "audioUrl": "https://soundcloud.com/languagetransfer/introduction-to-turkish",
-      "pages": [
-        9,
-        10,
-        11
+        63,
+        64,
+        65
       ],
-      "boundary": "Only the first line of page 11 belongs to track 04; track 05 begins immediately afterwards."
+      "boundary": "Track 26 starts on PDF page 63 and ends after the explanation of Onu idealize ediyor on page 65, before Track 27.",
+      "verifiedTitle": "Introduction to Turkish, Track 26 - Language Transfer, The Thinking Method"
     },
-    "05": {
-      "audioUrl": "https://www.youtube.com/watch?v=QDINJOybI58",
+    "27": {
+      "audioUrl": "https://www.youtube.com/watch?v=vpr6AE66eg0",
       "pages": [
-        11,
-        12,
-        13,
-        14
+        65,
+        66
       ],
-      "boundary": "Track 5 starts on PDF page 11; its last page is 14. Track 6 starts on PDF page 14; exclude its content.",
-      "verifiedTitle": "Introduction to Turkish, Track 5 - Language Transfer, The Thinking Method"
+      "boundary": "Track 27 starts on PDF page 65 after the explanation of Onu idealize ediyor and ends on page 66 before Track 28.",
+      "verifiedTitle": "Introduction to Turkish, Track 27 - Language Transfer, The Thinking Method"
     },
-    "06": {
-      "audioUrl": "https://www.youtube.com/watch?v=42cu3wSXOzg",
+    "28": {
+      "audioUrl": "https://www.youtube.com/watch?v=2c8VV6QoU-Q",
       "pages": [
-        14,
-        15,
-        16
+        66,
+        67,
+        68
       ],
-      "boundary": "Track 6 starts on PDF page 14; its last page is 16. Track 7 starts on PDF page 16; exclude its content.",
-      "verifiedTitle": "Introduction to Turkish, Track 6 - Language Transfer, The Thinking Method"
+      "boundary": "Track 28 starts on PDF page 66 before the note on the Arabic root and ends on page 68 before Track 29.",
+      "verifiedTitle": "Introduction to Turkish, Track 28 - Language Transfer, The Thinking Method"
     },
-    "07": {
-      "audioUrl": "https://www.youtube.com/watch?v=Bfl52g4Vjsk",
+    "29": {
+      "audioUrl": "https://www.youtube.com/watch?v=zrGGU9K4dWo",
       "pages": [
-        16,
-        17,
-        18
+        68,
+        69
       ],
-      "boundary": "Track 7 starts on PDF page 16; its last page is 18. Track 8 starts on PDF page 19; exclude its content.",
-      "verifiedTitle": "Introduction to Turkish, Track 7 - Language Transfer, The Thinking Method"
+      "boundary": "Track 29 starts on PDF page 68 before Bunu ona satıyorum and ends on page 69 before Track 30.",
+      "verifiedTitle": "Introduction to Turkish, Track 29 - Language Transfer, The Thinking Method"
     },
-    "08": {
-      "audioUrl": "https://www.youtube.com/watch?v=s6wKRDw8_40",
+    "30": {
+      "audioUrl": "https://www.youtube.com/watch?v=43NvN2IDJnc",
       "pages": [
-        19,
-        20,
-        21
+        69,
+        70,
+        71,
+        72
       ],
-      "boundary": "Track 8 starts on PDF page 19; its last page is 21. Track 9 starts on PDF page 21; exclude its content.",
-      "verifiedTitle": "Introduction to Turkish, Track 8 - Language Transfer, The Thinking Method"
-    },
-    "09": {
-      "audioUrl": "https://www.youtube.com/watch?v=bZtUxontf9Y",
-      "pages": [
-        21,
-        22,
-        23
-      ],
-      "boundary": "Track 9 starts on PDF page 21; its last page is 23. Track 10 starts on PDF page 23; exclude its content.",
-      "verifiedTitle": "Introduction to Turkish, Track 9 - Language Transfer, The Thinking Method"
+      "boundary": "Track 30 starts on PDF page 69 with the review of vermek and ends on page 72 before Track 31.",
+      "verifiedTitle": "Introduction to Turkish, Track 30 - Language Transfer, The Thinking Method"
     }
   },
   "playlistUrl": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvsv6ZRD0BGvleRS62Cya3A6"

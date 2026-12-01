@@ -4,7 +4,7 @@ import '@fontsource-variable/noto-sans-arabic';
 import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
-import themeScript from '../scripts/theme.js?raw';
+import themeInitScript from '../scripts/theme-init.js?raw';
 import { getLessons, SOURCE_URL } from '../lib/course';
 interface Props { title?: string; description?: string; active?: string; lesson?: string; }
 const { title, description = 'مراجعة عربية منظمة لدروس Language Transfer التركية، مع القواعد والكلمات وتمارين التفكير.', active = 'lessons', lesson = '' } = Astro.props;
@@ -23,8 +23,9 @@ const coverage = await getCoverage();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#FAFBF7" />
-    <script is:inline set:html={themeScript}></script>
+    <script is:inline set:html={themeInitScript}></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title ? title + ' — دفتر التركية' : 'دفتر التركية — نفهم، ثم نبني الجملة'}</title>
   </head>
@@ -71,6 +72,7 @@ const coverage = await getCoverage();
     </footer>
     <p id="site-status" class="sr-only" role="status" aria-live="polite"></p>
     <script>
+      import '../scripts/theme';
       import '../scripts/app';
     </script>
   </body>

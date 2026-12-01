@@ -27,8 +27,8 @@ const coverage = await getCoverage();
       {words.map((word) => <details class="word-row" id={word.id} data-word data-lessons={JSON.stringify(word.data.lessons)} data-word-search={[word.data.word, word.id, word.data.meaning, ...word.data.forms.flatMap((form) => [form.text, form.meaning])].join(' ')}>
         <summary>
           <span class="word-head"><bdi lang="tr" dir="ltr">{word.data.word}</bdi><small>{word.data.kind}</small></span>
-          <span class="word-meaning" data-word-meaning>{word.data.meaning}</span>
-          <span class="meaning-placeholder" data-meaning-placeholder hidden>فكّر في المعنى، ثم افتح الكلمة</span>
+          <span class="word-meaning">{word.data.meaning}</span>
+          <span class="meaning-placeholder">فكّر في المعنى، ثم افتح الكلمة</span>
           <span class="word-first">درس {arabic(Number(word.data.firstLesson))}<Icon name="chevron" size={17} /></span>
         </summary>
         <div class="word-body">
@@ -44,3 +44,7 @@ const coverage = await getCoverage();
     <p class="quiet-note">الصيغ المتصلة مثل <bdi lang="tr" dir="ltr">boşum</bdi> و<bdi lang="tr" dir="ltr">boşsun</bdi> موجودة تحت الكلمة الأساسية <a href="#bos" lang="tr" dir="ltr">boş</a>. يمكنك البحث عنها أيضًا.</p>
   </main>
 </Base>
+
+<script>
+  import '../../scripts/vocabulary';
+</script>

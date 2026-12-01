@@ -75,7 +75,7 @@ for (const { id, data } of grammar) {
 
 for (const word of vocabulary) {
   unique(word.lessons, 'word lesson reference');
-  assert.equal(word.firstLesson, [...word.lessons].sort()[0], 'Incorrect first lesson for ' + word.id);
+  assert.equal(word.firstLesson, word.lessons.toSorted()[0], 'Incorrect first lesson for ' + word.id);
   assert.ok(word.meaning && word.example && word.translation && word.source.pages.length);
   for (const id of word.lessons) {
     assert.ok(byLesson.has(id), 'Word links to unpublished lesson: ' + word.id);

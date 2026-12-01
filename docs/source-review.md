@@ -1,5 +1,29 @@
 # مراجعة مصدر العينة
 
+## إضافة الدروس ٢٧–٣٠
+
+طُوبقت التسجيلات الأربعة مع عناوين المسارات ٢٧–٣٠ في قائمة Language Transfer الرسمية على YouTube، ولم تُشتق الروابط من أرقام الدروس. رُوجع التفريغ ضمن الحدود التالية:
+
+| الدرس | صفحات PDF | آخر مثال قبل الدرس التالي |
+| --- | --- | --- |
+| ٢٧ | ٦٥–٦٦ | <bdi lang="tr" dir="ltr">Onlara teşekkür etmek istiyorum.</bdi> |
+| ٢٨ | ٦٦–٦٨ | <bdi lang="tr" dir="ltr">Komiğiz.</bdi> |
+| ٢٩ | ٦٨–٦٩ | <bdi lang="tr" dir="ltr">Sana satmak istiyorum.</bdi> |
+| ٣٠ | ٦٩–٧٢ | <bdi lang="tr" dir="ltr">Ne zaman benden isteyecek?</bdi> |
+
+ضوابط التحرير في هذه الدفعة:
+
+- اعتُمدت الصيغ القياسية: <bdi lang="tr" dir="ltr">teşekkürler</bdi> و<bdi lang="tr" dir="ltr">teşekkür etmek</bdi> و<bdi lang="tr" dir="ltr">komiğim</bdi> و<bdi lang="tr" dir="ltr">tadıyorum</bdi> و<bdi lang="tr" dir="ltr">vereceğim</bdi> و<bdi lang="tr" dir="ltr">yapacağım</bdi>، بدل المحاولات المترددة في التسجيل مثل <bdi lang="tr" dir="ltr">komikim</bdi> و<bdi lang="tr" dir="ltr">tadiyorum</bdi> و<bdi lang="tr" dir="ltr">verecekim</bdi>.
+- كُتب <bdi lang="tr" dir="ltr">check-out</bdi> بالصيغة التي يعرضها التفريغ في أغلب المواضع، مع توحيد <bdi lang="tr" dir="ltr">chek-out</bdi> الواردة مرة واحدة.
+- فُصلت صيغ «إلى» للضمائر عن صيغ المفعول المباشر: <bdi lang="tr" dir="ltr">ona/onu</bdi> و<bdi lang="tr" dir="ltr">onlara/onları</bdi>، وبيّنت الصيغ غير القاعدية <bdi lang="tr" dir="ltr">bana</bdi> و<bdi lang="tr" dir="ltr">sana</bdi>.
+- عُرض تحول <bdi lang="tr" dir="ltr">t → d</bdi> بوصفه استثناءً في أفعال معدودة، لا قاعدة عامة، وفق مقارنة الدرس ٢٨ بين <bdi lang="tr" dir="ltr">tatmak</bdi> و<bdi lang="tr" dir="ltr">itmek</bdi> و<bdi lang="tr" dir="ltr">atmak</bdi>.
+- بُني المستقبل المثبت في الدرس ٣٠ من المصدر، مع إظهار نهايات الشخص وتلطيف <bdi lang="tr" dir="ltr">k</bdi> إلى <bdi lang="tr" dir="ltr">ğ</bdi> قبل الحركة. أُجّل نفي المستقبل وصيغ <bdi lang="tr" dir="ltr">yazmak</bdi> و<bdi lang="tr" dir="ltr">söylemek</bdi> و<bdi lang="tr" dir="ltr">sonra</bdi> إلى ما بعد الدرس ٣٠، لأنها تقع في المسارات ٣١–٣٢ ولا تدخل ملخص الدرس ٣٠.
+- أُبقيت ملاحظة التفريغ عن صلة <bdi lang="tr" dir="ltr">teşekkür</bdi> بالجذر العربي ش-ك-ر توضيحًا موسومًا، دون تقديمها كقاعدة لبناء الكلمات التركية.
+
+## إضافة الدرس ٢٦
+
+طُوبق التسجيل مع عنوان المسار ٢٦ على قناة Language Transfer. يبدأ الدرس في الصفحة ٦٣ وينتهي في الصفحة ٦٥ بعد شرح <bdi lang="tr" dir="ltr">Onu idealize ediyor.</bdi>، ويبدأ الدرس ٢٧ في الصفحة نفسها. اعتمدت المراجعة كتابة <bdi lang="tr" dir="ltr">idealize etmek</bdi> التي يستخدمها التفريغ عند المثال الختامي.
+
 ## إضافة الدروس ٢٢–٢٥
 
 طُوبقت التسجيلات بعناوينها في القائمة الرسمية، ورُوجع التفريغ ضمن الحدود التالية:

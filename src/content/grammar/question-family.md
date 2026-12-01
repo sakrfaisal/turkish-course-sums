@@ -5,11 +5,13 @@ order: 24
 description: اختر الأداة التي تطلب نوع المعلومة المقصود.
 lessons:
   - "18"
+  - "30"
 source:
   pages:
     - 44
     - 45
     - 46
+    - 71
 examples:
   - text: Neredesin?
     translation: أين أنت؟
@@ -60,3 +62,5 @@ examples:
 <bdi lang="tr" dir="ltr">Neredesin?</bdi> أين أنت؟ و<bdi lang="tr" dir="ltr">Nereye gidiyorsun?</bdi> إلى أين تذهب؟ و<bdi lang="tr" dir="ltr">Nereden geliyorsun?</bdi> من أين تأتي؟ وظيفة المكان تحدد الأداة.
 
 <bdi lang="tr" dir="ltr">Ne zaman</bdi> كلمتان: «أي وقت»، ومعناهما الطبيعي «متى». قد يتغير ترتيب السؤال لإبراز جزء معين، لكنه لا يحول أداة مكان إلى أداة وقت.
+
+في الدرس ٣٠ يأتي السؤال عن الوقت مع المستقبل: <bdi lang="tr" dir="ltr">Ne zaman check-out yapacaksın?</bdi> «متى ستسجّل المغادرة؟». الأداة تحدد نوع المعلومة، ولاحقة الفعل تحدد الزمن والشخص.

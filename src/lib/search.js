@@ -13,8 +13,9 @@ export function normalizeSearch(value) {
     .trim();
 }
 
-/** @param {string} text @param {string} query */
-export function matchesSearch(text, query) {
-  const haystack = normalizeSearch(text);
-  return normalizeSearch(query).split(' ').filter(Boolean).every((word) => haystack.includes(word));
+/** @param {string} query */
+export function createSearchMatcher(query) {
+  const terms = normalizeSearch(query).split(' ').filter(Boolean);
+  /** @param {string} normalizedText */
+  return (normalizedText) => terms.every((term) => normalizedText.includes(term));
 }

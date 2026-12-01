@@ -9,6 +9,9 @@ lessons:
   - "09"
   - "21"
   - "24"
+  - "27"
+  - "28"
+  - "29"
 source:
   pages:
     - 11
@@ -25,6 +28,9 @@ source:
     - 52
     - 53
     - 60
+    - 65
+    - 67
+    - 69
 examples:
   - text: Almak istiyorum.
     translation: أريد أن آخذه / أشتريه.
@@ -57,3 +63,5 @@ examples:
 للسؤال نضيف <bdi lang="tr" dir="ltr">ne</bdi> قبل المصدر: <bdi lang="tr" dir="ltr">Ne bilmek istiyorsun?</bdi>. وإذا ذُكر وقت في الترتيب العادي، يأتي غالبًا قرب البداية: <bdi lang="tr" dir="ltr">Bu akşam gitmek istiyorum.</bdi>.
 
 انتبه إلى الفرق بين «أريد أن أفعل» و«أفعل». وجود المصدر مع الرغبة لا يخبرنا وحده بأن الفعل المطلوب يحدث بالفعل. المفعول المحذوف في بعض أمثلة المصدر يُفهم من السياق.
+
+تتكرر الصيغة نفسها في الدروس اللاحقة: <bdi lang="tr" dir="ltr">Ona teşekkür etmek istiyorum.</bdi>، و<bdi lang="tr" dir="ltr">Bunu tatmak istiyorum.</bdi>، و<bdi lang="tr" dir="ltr">Ona satmak istemiyorum.</bdi>. في كل مثال يبقى الفعل المطلوب مصدرًا، وتتغير صيغة الرغبة وحدها.

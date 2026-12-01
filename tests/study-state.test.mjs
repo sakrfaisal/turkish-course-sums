@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeSearch, matchesSearch } from '../src/lib/search.js';
+import { createSearchMatcher, normalizeSearch } from '../src/lib/search.js';
 import { emptyProgress, parseProgress, toggleReviewed } from '../src/lib/progress.js';
+
+const matchesSearch = (text, query) => createSearchMatcher(query)(normalizeSearch(text));
 
 test('Arabic search ignores diacritics, tatweel and alif variants', () => {
   assert.equal(normalizeSearch('أَنَا مُتَـعَب'), 'انا متعب');

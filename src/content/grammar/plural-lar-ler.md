@@ -42,6 +42,7 @@ lessons:
   - "23"
   - "24"
   - "25"
+  - "27"
 source:
   pages:
     - 54
@@ -53,6 +54,8 @@ source:
     - 61
     - 62
     - 63
+    - 65
+    - 66
 ---
 
 ## جمع الاسم ثم بيان موقعه
@@ -64,3 +67,5 @@ source:
 ## الغائب الجمع في الحاضر
 
 في <bdi lang="tr" dir="ltr">gidiyorlar</bdi> تحمل <bdi lang="tr" dir="ltr">lar</bdi> جمع الغائب. إذا ذكرت الفاعل الجمع صراحةً في جمل الدروس، أمكن إبقاء الفعل بصيغة الغائب المفرد، مثل <bdi lang="tr" dir="ltr">Onlar nereye gidiyor?</bdi> و<bdi lang="tr" dir="ltr">Turistler nereye gidiyor?</bdi>. ويعرض الدرس ٢٣ أيضًا استعمال نهاية الجمع مع <bdi lang="tr" dir="ltr">onlar</bdi>. وحين لا يظهر الفاعل في <bdi lang="tr" dir="ltr">Nereye gidiyorlar?</bdi> تحمل نهاية الفعل معلومة الجمع.
+
+في الدرس ٢٧ تظهر <bdi lang="tr" dir="ltr">ler</bdi> في <bdi lang="tr" dir="ltr">teşekkürler</bdi> «شكرًا»، وتظهر <bdi lang="tr" dir="ltr">onlara</bdi> من <bdi lang="tr" dir="ltr">onlar</bdi> مع لاحقة «إلى». الجمع باقٍ في الأساس، ثم تأتي اللاحقة بعده.

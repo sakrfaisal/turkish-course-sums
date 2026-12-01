@@ -5,12 +5,14 @@ order: 25
 description: احذف نهاية المصدر لتطلب الفعل من شخص واحد.
 lessons:
   - "19"
+  - "29"
 source:
   pages:
     - 46
     - 47
     - 48
     - 49
+    - 69
 examples:
   - text: Beni bekle!
     translation: انتظرني!
@@ -39,3 +41,5 @@ examples:
 احتفظ بالمفعول والوجهة: <bdi lang="tr" dir="ltr">Beni bekle!</bdi> انتظرني، و<bdi lang="tr" dir="ltr">Buraya gel!</bdi> تعال إلى هنا. ويمكن وصل أمرين مع <bdi lang="tr" dir="ltr">ve</bdi> أو دونها: <bdi lang="tr" dir="ltr">Gel ve bizi gör!</bdi>.
 
 هذه الصيغة مفردة غير رسمية، وليست نموذج مخاطبة الجماعة أو الطلب المهذب. للنهي أضف <bdi lang="tr" dir="ltr">ma/me</bdi> كما في <bdi lang="tr" dir="ltr">Gitme!</bdi>، ولا تستخدم <bdi lang="tr" dir="ltr">değil</bdi> لنفي فعل الأمر.
+
+في الدرس ٢٩ يأتي الأمر من <bdi lang="tr" dir="ltr">vermek</bdi>: <bdi lang="tr" dir="ltr">Bana ver!</bdi> «أعطني إياه!»، ويمكن تقديم الفعل: <bdi lang="tr" dir="ltr">Ver bana!</bdi>. ومع <bdi lang="tr" dir="ltr">gelmek</bdi> يمكن وصل أمرين: <bdi lang="tr" dir="ltr">Gel bana ver!</bdi> أو <bdi lang="tr" dir="ltr">Gel ve bana ver!</bdi>.
