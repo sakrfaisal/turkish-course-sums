@@ -2,7 +2,6 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
-import LessonRail from '../../components/LessonRail.astro';
 import Sentence from '../../components/Sentence.astro';
 import Exercise from '../../components/Exercise.astro';
 import BidiText from '../../components/BidiText.astro';
@@ -20,11 +19,9 @@ const relatedRules = rules.filter((item) => lesson.data.grammar.includes(item.id
 const relatedWords = words.filter((item) => lesson.data.vocabulary.includes(item.id));
 ---
 <Base title={'الدرس ' + arabic(lesson.data.number) + ': ' + lesson.data.title} description={lesson.data.description} lesson={lesson.id}>
-  <main id="main" class="page-shell">
-    <details class="mobile-index"><summary>فهرس عينة الدروس <Icon name="chevron" size={17} /></summary><LessonRail current={lesson.id} /></details>
-    <div class="reading-layout">
-      <div class="desktop-rail"><LessonRail current={lesson.id} /></div>
-      <article class="lesson-article">
+  <main id="main" class="page-shell narrow-page">
+    <a class="back-link" href="/"><Icon name="arrow" size={16} /> كل الدروس</a>
+    <article class="lesson-article">
         <header class="lesson-heading">
           <div class="lesson-heading-number" dir="ltr" aria-label={'الدرس ' + arabic(lesson.data.number)}>{lesson.id}</div>
           <div><h1><BidiText text={lesson.data.title} /></h1><p class="article-lead"><BidiText text={lesson.data.description} /></p></div>
@@ -61,7 +58,6 @@ const relatedWords = words.filter((item) => lesson.data.vocabulary.includes(item
           {next ? <a class="next-lesson" href={lessonUrl(next.id)}><small>{next.data.number === lesson.data.number + 1 ? 'الدرس التالي' : 'درس آخر متاح'}</small><span><span><BidiText text={next.data.title} /></span> <Icon name="arrow" size={17} /></span></a> : <a class="next-lesson" href="/"><small>نهاية العينة</small><span>عد إلى فهرس الدروس <Icon name="arrow" size={17} /></span></a>}
         </nav>
       </article>
-    </div>
   </main>
 </Base>
 

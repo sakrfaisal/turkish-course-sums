@@ -28,9 +28,6 @@ function saveProgress() {
 }
 
 function updateProgressUI() {
-  document.querySelectorAll<HTMLElement>('[data-reviewed-dot]').forEach((element) => {
-    element.hidden = !progress.reviewed.includes(element.dataset.reviewedDot || '');
-  });
   document.querySelectorAll<HTMLElement>('[data-lesson-status]').forEach((element) => {
     const reviewed = progress.reviewed.includes(element.dataset.lessonStatus || '');
     element.textContent = reviewed ? 'راجعته' : 'جاهز للمراجعة';

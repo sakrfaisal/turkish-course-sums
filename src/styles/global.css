@@ -139,13 +139,10 @@
   .site-header { position: sticky; top: 0; z-index: 30; background: var(--paper); border-bottom: 1px solid var(--rules); }
   .header-inner { width: min(1280px, calc(100% - 80px)); margin-inline: auto; min-height: 96px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
   .site-footer { width: min(1180px, calc(100% - 96px)); margin: 70px auto 0; padding-block: 30px; border-top: 1px solid var(--rules); display: grid; grid-template-columns: 1fr auto; gap: 12px 32px; color: var(--secondary); font-size: 14px; }
-  .reading-layout { display: grid; grid-template-columns: 212px minmax(0, 1fr); gap: 64px; padding-block-start: 46px; align-items: start; }
-  .lesson-article { width: 100%; max-width: 760px; min-width: 0; padding-block-end: 10px; }
-  .desktop-rail { position: sticky; top: 124px; max-height: calc(100dvh - 148px); overflow-y: auto; scrollbar-width: thin; padding-inline-end: 5px; }
+  .lesson-article { width: 100%; min-width: 0; padding-block-end: 10px; }
   .reference-page { padding-block-start: 50px; }
   .reference-layout { display: grid; grid-template-columns: 212px minmax(0, 1fr); gap: 64px; align-items: start; margin-block-start: 42px; }
   .narrow-page { max-width: 780px; padding-block-start: 42px; }
-  .mobile-index { display: none; }
 }
 
 @layer components {
@@ -202,7 +199,6 @@
   .section-heading p { font-size: 14px; color: var(--secondary); margin-block-start: 3px; }
   .section-heading h2 { font-size: 23px; }
   .count-note { font-size: 12px; color: var(--secondary); white-space: nowrap; }
-  .rail-lessons { list-style: none; padding: 0; }
   [data-complete='true'] { color: var(--accent); font-weight: 650; }
   .small-icon { display: inline-flex; color: var(--accent); }
   .quiet-note { color: var(--secondary); font-size: 13px; line-height: 2.1; margin-block-start: 25px; }
@@ -211,15 +207,8 @@
   .back-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--secondary); font-size: 13px; }
   .back-link > svg { transform: rotate(180deg); }
   .rail-heading { font-size: 11px; color: var(--secondary); margin-block: 27px 12px; }
-  .rail-lessons li + li { margin-block-start: 6px; }
-  .rail-lessons a { display: flex; gap: 12px; align-items: center; border-radius: 7px; min-height: 56px; padding: 11px 10px; font-size: 12px; line-height: 1.95; }
-  .rail-lessons a:hover { background: var(--soft); }
-  .rail-lessons a[aria-current='page'] { background: var(--accent-light); color: var(--accent); font-weight: 600; }
   .rail-number { font-family: var(--latin); font-size: 17px; color: var(--secondary); font-weight: 500; }
-  .review-dot { color: var(--accent); margin-inline-start: auto; }
-  .rail-note { display: flex; gap: 10px; align-items: flex-start; border-top: 1px solid var(--rules); padding-block-start: 24px; margin-block-start: 25px; color: var(--secondary); font-size: 12px; }
-  .rail-note svg { margin-block-start: 4px; flex-shrink: 0; color: var(--accent); }
-  .lesson-heading { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 17px; align-items: start; }
+  .lesson-heading { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 17px; align-items: start; margin-block-start: 6px; }
   .lesson-heading-number { font-family: var(--latin); font-size: 64px; line-height: 1.55; font-weight: 300; color: var(--number); }
   .lesson-heading h1 { font-size: 33px; font-weight: 650; }
   .article-lead { color: var(--secondary); font-size: 16px; line-height: 2; margin-block-start: 13px; max-width: 700px; }
@@ -397,22 +386,12 @@
     .header-inner { width: calc(100% - 48px); grid-template-columns: 1fr auto 1fr; gap: 15px; }
     .sample-badge { display: none; }
     .page-shell, .site-footer { width: calc(100% - 64px); }
-    .reading-layout, .reference-layout { grid-template-columns: 175px minmax(0, 1fr); gap: 33px; }
+    .reference-layout { grid-template-columns: 175px minmax(0, 1fr); gap: 33px; }
     .lesson-heading h1 { font-size: 29px; }
     .lesson-heading { grid-template-columns: 54px minmax(0, 1fr); }
     .lesson-heading-number { font-size: 53px; }
-    .rail-lessons a { gap: 8px; padding-inline: 6px; }
   }
   @media (max-width: 800px) {
-    .reading-layout { display: block; padding-block-start: 28px; }
-    .desktop-rail { display: none; }
-    .mobile-index { display: block; padding: 12px 0; border-bottom: 1px solid var(--rules); }
-    .mobile-index > summary { display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: var(--accent); font-size: 13px; }
-    .mobile-index .lesson-rail { padding-block: 10px 18px; }
-    .mobile-index .back-link, .mobile-index .rail-note, .mobile-index .rail-heading { display: none; }
-    .mobile-index .rail-lessons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .mobile-index .rail-lessons li { margin: 0; }
-    .lesson-article { max-width: none; }
     .reference-layout { display: block; margin-block-start: 12px; }
     .topic-rail { position: static; margin-block-end: 25px; }
     .topic-rail nav { flex-direction: row; flex-wrap: wrap; gap: 8px; }
