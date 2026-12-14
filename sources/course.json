@@ -33,7 +33,12 @@
     27,
     28,
     29,
-    30
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
   ],
   "lessons": {
     "01": {
@@ -330,6 +335,58 @@
       ],
       "boundary": "Track 30 starts on PDF page 69 with the review of vermek and ends on page 72 before Track 31.",
       "verifiedTitle": "Introduction to Turkish, Track 30 - Language Transfer, The Thinking Method"
+    },
+    "31": {
+      "audioUrl": "https://www.youtube.com/watch?v=AkPoljfPVpQ",
+      "pages": [
+        72,
+        73,
+        74
+      ],
+      "boundary": "Track 31 starts on PDF page 72 with Yazmak and ends on page 74 after Sana bir şey söylemek istiyorum, before Track 32.",
+      "verifiedTitle": "Introduction to Turkish, Track 31 - Language Transfer, The Thinking Method"
+    },
+    "32": {
+      "audioUrl": "https://www.youtube.com/watch?v=mnzmvOHZq_Y",
+      "pages": [
+        74,
+        75,
+        76
+      ],
+      "boundary": "Track 32 starts on PDF page 74 with the review of çünkü and görmek and ends on page 76 after Satmayacaksın, before Track 33.",
+      "verifiedTitle": "Introduction to Turkish, Track 32 - Language Transfer, The Thinking Method"
+    },
+    "33": {
+      "audioUrl": "https://www.youtube.com/watch?v=HGJ-sOfXc0k",
+      "pages": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "boundary": "Track 33 starts on PDF page 76 with the review of gitmek and ends on page 79 after Orda onu beklemek için eve gideceğim, before Track 34.",
+      "verifiedTitle": "Introduction to Turkish, Track 33 - Language Transfer, The Thinking Method"
+    },
+    "34": {
+      "audioUrl": "https://www.youtube.com/watch?v=yM2EaOhJp9o",
+      "pages": [
+        79,
+        80,
+        81
+      ],
+      "boundary": "Track 34 starts on PDF page 79 with word building and ends on page 81 after gelişmek, before Track 35.",
+      "verifiedTitle": "Introduction to Turkish, Track 34 - Language Transfer, The Thinking Method"
+    },
+    "35": {
+      "audioUrl": "https://www.youtube.com/watch?v=4Z0WcKJdkvc",
+      "pages": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "boundary": "Track 35 starts on PDF page 81 with Hoş geldin and ends on page 84 after Yorgundum, before Track 36.",
+      "verifiedTitle": "Introduction to Turkish, Track 35 - Language Transfer, The Thinking Method"
     }
   },
   "playlistUrl": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvsv6ZRD0BGvleRS62Cya3A6"

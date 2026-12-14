@@ -1,5 +1,24 @@
 # مراجعة مصدر العينة
 
+## إضافة الدروس ٣١–٣٥
+
+طُوبقت التسجيلات الخمسة مع عناوين المسارات ٣١–٣٥ في قائمة Language Transfer الرسمية على YouTube، ولم تُشتق الروابط من أرقام الدروس. رُوجع التفريغ ضمن الحدود التالية:
+
+| الدرس | صفحات PDF | آخر مثال قبل الدرس التالي |
+| --- | --- | --- |
+| ٣١ | ٧٢–٧٤ | <bdi lang="tr" dir="ltr">Sana bir şey söylemek istiyorum.</bdi> |
+| ٣٢ | ٧٤–٧٦ | <bdi lang="tr" dir="ltr">Satmayacaksın.</bdi> |
+| ٣٣ | ٧٦–٧٩ | <bdi lang="tr" dir="ltr">Orada onu beklemek için eve gideceğim.</bdi> |
+| ٣٤ | ٧٩–٨١ | <bdi lang="tr" dir="ltr">Gelişmek</bdi> |
+| ٣٥ | ٨١–٨٤ | <bdi lang="tr" dir="ltr">Yorgundum.</bdi> |
+
+ضوابط التحرير في هذه الدفعة:
+
+- اعتُمدت التهجئة التركية القياسية وتصحيح أخطاء التفريغ المطبعي في الصفحات ٧٥–٨١، ومنها: <bdi lang="tr" dir="ltr">İstiyorum</bdi> و<bdi lang="tr" dir="ltr">İstemiyorum</bdi> و<bdi lang="tr" dir="ltr">İçin</bdi> بحرف <bdi lang="tr" dir="ltr">İ</bdi> المنقوط، و<bdi lang="tr" dir="ltr">Satacağım</bdi> بدل <bdi lang="tr" dir="ltr">Satacağim</bdi>، و<bdi lang="tr" dir="ltr">bir şey</bdi> بدل <bdi lang="tr" dir="ltr">bir sey</bdi>، و<bdi lang="tr" dir="ltr">öğrenmek/öğretmek</bdi> بدل <bdi lang="tr" dir="ltr">örenmek/öretmek</bdi>، و<bdi lang="tr" dir="ltr">tanımak/tanıtmak</bdi> بدل <bdi lang="tr" dir="ltr">tanamak/tanatmak</bdi>، و<bdi lang="tr" dir="ltr">alışmak</bdi> بدل <bdi lang="tr" dir="ltr">alaşmak</bdi>، و<bdi lang="tr" dir="ltr">yazışmak</bdi> بدل <bdi lang="tr" dir="ltr">yazaşmak</bdi>، و<bdi lang="tr" dir="ltr">atışmak</bdi> بدل <bdi lang="tr" dir="ltr">atuşmak</bdi>.
+- استُبعدت المحاولات المترددة للمتعلّمة من الإجابات المعتمدة مثل <bdi lang="tr" dir="ltr">Yazmacağım</bdi> و<bdi lang="tr" dir="ltr">Verecekim</bdi> و<bdi lang="tr" dir="ltr">Sana görmek istiyoruz</bdi> و<bdi lang="tr" dir="ltr">Ne iste-siniz</bdi>.
+- عُرضت الصيغ القياسية <bdi lang="tr" dir="ltr">orada</bdi> و<bdi lang="tr" dir="ltr">buradayım</bdi> في الحلول مع الإشارة إلى الاختصار المنطوق <bdi lang="tr" dir="ltr">orda</bdi> و<bdi lang="tr" dir="ltr">burdayım</bdi> في الشرح.
+- أُجّل محتوى المسار ٣٦ (مثل <bdi lang="tr" dir="ltr">dün</bdi> وتصلب <bdi lang="tr" dir="ltr">d → t</bdi> في <bdi lang="tr" dir="ltr">yaptım</bdi> و<bdi lang="tr" dir="ltr">sizi</bdi>) إلى ما بعد الدرس ٣٥.
+
 ## إضافة الدروس ٢٧–٣٠
 
 طُوبقت التسجيلات الأربعة مع عناوين المسارات ٢٧–٣٠ في قائمة Language Transfer الرسمية على YouTube، ولم تُشتق الروابط من أرقام الدروس. رُوجع التفريغ ضمن الحدود التالية:

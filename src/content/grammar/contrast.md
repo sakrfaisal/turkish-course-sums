@@ -6,6 +6,7 @@ description: كوّن كل جملة وحدها، ثم صِل المعنيين ب
 lessons:
   - "03"
   - "04"
+  - "35"
 source:
   pages:
     - 7

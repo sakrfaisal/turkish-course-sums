@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Tracks 31–35** — Added Arabic lesson reviews for tracks 31–35 (35 lessons, 38 grammar notes, and 127 vocabulary entries total), covering future negation, `bir` / `bir şey`, `için` purpose clauses, causative and reciprocal verb derivation, past tense (`-di/-dı/-du/-dü`), and plural/formal `siz`. The [source review](docs/source-review.md) records the new transcript boundaries and typo corrections.
+
 ## 0.1.0
 
 First repository release of the Turkish Study Notebook.

@@ -8,9 +8,9 @@ An Arabic-language review companion for [Language Transfer’s Introduction to T
 
 ## Features
 
-- **Lesson-by-lesson review.** The notebook covers the first 30 tracks in their original order, with short Arabic recaps, expandable explanations, and links to the recordings.
+- **Lesson-by-lesson review.** The notebook covers the first 35 tracks in their original order, with short Arabic recaps, expandable explanations, and links to the recordings.
 - **Sentence breakdowns and practice.** Examples break Turkish words into stems and suffixes where useful. Exercises reveal the answer and an explanation on demand.
-- **Cross-linked reference.** Browse 32 grammar notes and 96 vocabulary entries. Search in Arabic or Turkish, filter by lesson, and hide meanings to test your recall.
+- **Cross-linked reference.** Browse 38 grammar notes and 127 vocabulary entries. Search in Arabic or Turkish, filter by lesson, and hide meanings to test your recall.
 - **Progress stored on the device.** The browser remembers the last lesson you opened and the lessons you marked as reviewed. The site needs no account or database.
 - **Arabic-first layout.** Turkish text reads left to right within Arabic pages. The site supports light, dark, and system themes on desktop and mobile.
 

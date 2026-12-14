@@ -6,6 +6,7 @@ description: ميّز عائلة النهاية ثم اختر حركتها من 
 lessons:
   - "14"
   - "15"
+  - "35"
 source:
   pages:
     - 34

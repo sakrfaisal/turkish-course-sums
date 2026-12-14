@@ -6,6 +6,7 @@ description: الوصف أولًا، ثم değil متصلة بالنهاية ا�
 lessons:
   - "03"
   - "04"
+  - "35"
 source:
   pages:
     - 6

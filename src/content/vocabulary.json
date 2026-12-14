@@ -324,7 +324,8 @@
       "17",
       "19",
       "20",
-      "22"
+      "22",
+      "35"
     ],
     "example": "Doktor değilim.",
     "translation": "لست طبيبًا.",
@@ -352,7 +353,10 @@
       "pages": [
         6,
         7,
-        9
+        9,
+        81,
+        82,
+        84
       ]
     }
   },
@@ -400,7 +404,8 @@
       "09",
       "11",
       "21",
-      "22"
+      "22",
+      "35"
     ],
     "example": "Boşum ama yorgunum.",
     "translation": "أنا متفرغ، لكنني متعب.",
@@ -414,7 +419,8 @@
         7,
         8,
         10,
-        11
+        11,
+        84
       ]
     }
   },
@@ -494,7 +500,8 @@
       "13",
       "14",
       "22",
-      "24"
+      "24",
+      "35"
     ],
     "example": "Boşum ama yorgunum.",
     "translation": "أنا متفرغ، لكنني متعب.",
@@ -529,7 +536,8 @@
         9,
         10,
         11,
-        61
+        61,
+        84
       ]
     }
   },
@@ -588,7 +596,8 @@
       "07",
       "13",
       "21",
-      "26"
+      "26",
+      "35"
     ],
     "example": "Çok yorgun değilim.",
     "translation": "لست متعبًا جدًا.",
@@ -622,7 +631,8 @@
       "pages": [
         10,
         11,
-        64
+        64,
+        84
       ]
     }
   },
@@ -642,7 +652,8 @@
       "15",
       "19",
       "20",
-      "26"
+      "26",
+      "35"
     ],
     "firstLesson": "12",
     "forms": [
@@ -670,7 +681,9 @@
     "source": {
       "pages": [
         28,
-        65
+        65,
+        82,
+        83
       ]
     }
   },
@@ -805,7 +818,11 @@
       "12",
       "13",
       "15",
-      "19"
+      "19",
+      "31",
+      "33",
+      "34",
+      "35"
     ],
     "firstLesson": "05",
     "forms": [
@@ -835,7 +852,11 @@
         11,
         12,
         13,
-        14
+        14,
+        73,
+        78,
+        81,
+        82
       ]
     }
   },
@@ -892,7 +913,9 @@
       "17",
       "18",
       "20",
-      "22"
+      "22",
+      "31",
+      "35"
     ],
     "firstLesson": "10",
     "forms": [
@@ -906,7 +929,9 @@
         23,
         24,
         25,
-        56
+        56,
+        73,
+        83
       ]
     }
   },
@@ -929,7 +954,8 @@
       "19",
       "20",
       "21",
-      "22"
+      "22",
+      "34"
     ],
     "firstLesson": "09",
     "forms": [
@@ -967,7 +993,9 @@
         21,
         22,
         23,
-        56
+        56,
+        80,
+        81
       ]
     },
     "note": "تأتي اسمًا بمعنى «طعام» أو «وجبة»، وتأتي مصدرًا بمعنى «أن يأكل». ميّز الوظيفة من السياق."
@@ -1004,7 +1032,11 @@
       "27",
       "28",
       "29",
-      "30"
+      "30",
+      "31",
+      "32",
+      "33",
+      "35"
     ],
     "firstLesson": "05",
     "forms": [
@@ -1046,7 +1078,11 @@
         55,
         65,
         69,
-        72
+        72,
+        74,
+        75,
+        78,
+        84
       ]
     }
   },
@@ -1067,7 +1103,8 @@
       "11",
       "12",
       "13",
-      "18"
+      "18",
+      "35"
     ],
     "firstLesson": "07",
     "forms": [],
@@ -1075,7 +1112,9 @@
       "pages": [
         16,
         17,
-        18
+        18,
+        83,
+        84
       ]
     }
   },
@@ -1256,7 +1295,8 @@
       "07",
       "10",
       "13",
-      "15"
+      "15",
+      "34"
     ],
     "firstLesson": "07",
     "example": "Ne bilmek istiyorsun?",
@@ -1287,7 +1327,9 @@
       "pages": [
         16,
         17,
-        18
+        18,
+        80,
+        81
       ]
     }
   },
@@ -1309,7 +1351,8 @@
       "22",
       "25",
       "26",
-      "28"
+      "28",
+      "33"
     ],
     "firstLesson": "07",
     "example": "Bu akşam gitmek istiyorum.",
@@ -1363,7 +1406,11 @@
         55,
         62,
         64,
-        66
+        66,
+        76,
+        77,
+        78,
+        79
       ]
     }
   },
@@ -1382,7 +1429,8 @@
       "25",
       "26",
       "27",
-      "29"
+      "29",
+      "35"
     ],
     "firstLesson": "08",
     "example": "O yapmak istiyor, ben değil.",
@@ -1411,7 +1459,9 @@
         57,
         60,
         65,
-        68
+        68,
+        82,
+        83
       ]
     }
   },
@@ -1731,7 +1781,8 @@
       "11",
       "13",
       "19",
-      "23"
+      "23",
+      "33"
     ],
     "firstLesson": "11",
     "example": "Beni bekliyorsun.",
@@ -1774,7 +1825,8 @@
         26,
         27,
         58,
-        59
+        59,
+        79
       ]
     }
   },
@@ -1900,7 +1952,8 @@
     "lessons": [
       "13",
       "14",
-      "23"
+      "23",
+      "33"
     ],
     "firstLesson": "13",
     "example": "Biz seni biliyoruz.",
@@ -1915,7 +1968,8 @@
       "pages": [
         31,
         32,
-        33
+        33,
+        78
       ]
     }
   },
@@ -1979,7 +2033,9 @@
       "14",
       "15",
       "19",
-      "23"
+      "23",
+      "32",
+      "33"
     ],
     "firstLesson": "14",
     "example": "Seni görüyorum.",
@@ -2012,7 +2068,10 @@
     "source": {
       "pages": [
         34,
-        35
+        35,
+        74,
+        75,
+        78
       ]
     }
   },
@@ -2024,7 +2083,8 @@
     "lessons": [
       "15",
       "16",
-      "17"
+      "17",
+      "31"
     ],
     "firstLesson": "15",
     "example": "Arabadan.",
@@ -2063,7 +2123,8 @@
       "pages": [
         35,
         36,
-        37
+        37,
+        74
       ]
     }
   },
@@ -2078,7 +2139,11 @@
       "18",
       "19",
       "24",
-      "29"
+      "29",
+      "31",
+      "33",
+      "34",
+      "35"
     ],
     "firstLesson": "16",
     "example": "Evden geliyoruz.",
@@ -2119,7 +2184,13 @@
         38,
         39,
         40,
-        69
+        69,
+        73,
+        78,
+        80,
+        81,
+        82,
+        83
       ]
     }
   },
@@ -2132,7 +2203,9 @@
       "16",
       "17",
       "22",
-      "24"
+      "24",
+      "31",
+      "33"
     ],
     "firstLesson": "16",
     "example": "Evdeyim.",
@@ -2185,7 +2258,10 @@
         38,
         39,
         40,
-        54
+        54,
+        74,
+        78,
+        79
       ]
     }
   },
@@ -2232,7 +2308,8 @@
       "17",
       "18",
       "22",
-      "25"
+      "25",
+      "35"
     ],
     "firstLesson": "17",
     "example": "Buradayım.",
@@ -2278,7 +2355,8 @@
         41,
         42,
         43,
-        44
+        44,
+        84
       ]
     }
   },
@@ -2291,7 +2369,8 @@
       "17",
       "18",
       "19",
-      "25"
+      "25",
+      "33"
     ],
     "firstLesson": "17",
     "example": "Buraya geliyor.",
@@ -2308,7 +2387,8 @@
         41,
         42,
         43,
-        44
+        44,
+        78
       ]
     }
   },
@@ -2448,7 +2528,9 @@
     "kind": "اسم",
     "lessons": [
       "18",
-      "30"
+      "30",
+      "31",
+      "35"
     ],
     "firstLesson": "18",
     "example": "Ne zaman geliyorsun?",
@@ -2468,7 +2550,10 @@
         44,
         45,
         46,
-        71
+        71,
+        73,
+        83,
+        84
       ]
     }
   },
@@ -2611,7 +2696,8 @@
       "20",
       "24",
       "25",
-      "29"
+      "29",
+      "32"
     ],
     "firstLesson": "20",
     "example": "Satmak istemiyorum.",
@@ -2653,7 +2739,8 @@
         59,
         60,
         68,
-        69
+        69,
+        76
       ]
     }
   },
@@ -2664,7 +2751,9 @@
     "kind": "أداة",
     "lessons": [
       "21",
-      "26"
+      "26",
+      "32",
+      "33"
     ],
     "firstLesson": "21",
     "example": "Çok yemek istemiyorum çünkü diyet yapıyorum.",
@@ -2678,7 +2767,11 @@
         51,
         52,
         53,
-        64
+        64,
+        74,
+        75,
+        77,
+        78
       ]
     }
   },
@@ -2785,7 +2878,8 @@
       "24",
       "25",
       "27",
-      "29"
+      "29",
+      "32"
     ],
     "firstLesson": "22",
     "example": "Buradayım ama onlar değil.",
@@ -2812,7 +2906,8 @@
         58,
         59,
         66,
-        69
+        69,
+        75
       ]
     }
   },
@@ -2822,7 +2917,8 @@
     "meaning": "هناك، في ذلك المكان",
     "kind": "أداة",
     "lessons": [
-      "25"
+      "25",
+      "33"
     ],
     "firstLesson": "25",
     "example": "Orada.",
@@ -2839,7 +2935,8 @@
     "source": {
       "pages": [
         61,
-        62
+        62,
+        79
       ]
     }
   },
@@ -2849,7 +2946,8 @@
     "meaning": "إلى هناك، إلى ذلك المكان",
     "kind": "أداة",
     "lessons": [
-      "25"
+      "25",
+      "33"
     ],
     "firstLesson": "25",
     "example": "Oraya gidiyoruz.",
@@ -2861,7 +2959,8 @@
     "source": {
       "pages": [
         61,
-        62
+        62,
+        78
       ]
     }
   },
@@ -3221,7 +3320,8 @@
     "kind": "ضمير",
     "lessons": [
       "27",
-      "29"
+      "29",
+      "31"
     ],
     "firstLesson": "27",
     "example": "Ona teşekkür etmek istiyorum.",
@@ -3244,7 +3344,8 @@
     "source": {
       "pages": [
         65,
-        68
+        68,
+        72
       ]
     }
   },
@@ -3255,7 +3356,8 @@
     "kind": "ضمير",
     "lessons": [
       "27",
-      "29"
+      "29",
+      "32"
     ],
     "firstLesson": "27",
     "example": "Onlara teşekkür etmek istiyorum.",
@@ -3279,7 +3381,8 @@
     "source": {
       "pages": [
         66,
-        69
+        69,
+        75
       ]
     }
   },
@@ -3322,7 +3425,8 @@
     "meaning": "أن يرمي",
     "kind": "فعل",
     "lessons": [
-      "28"
+      "28",
+      "34"
     ],
     "firstLesson": "28",
     "example": "Atıyorum.",
@@ -3340,7 +3444,8 @@
     ],
     "source": {
       "pages": [
-        67
+        67,
+        81
       ]
     }
   },
@@ -3351,7 +3456,9 @@
     "kind": "فعل",
     "lessons": [
       "29",
-      "30"
+      "30",
+      "32",
+      "33"
     ],
     "firstLesson": "29",
     "example": "Bunu sana veriyorum.",
@@ -3393,7 +3500,10 @@
         68,
         69,
         70,
-        71
+        71,
+        75,
+        76,
+        77
       ]
     }
   },
@@ -3403,7 +3513,8 @@
     "meaning": "إليّ",
     "kind": "ضمير",
     "lessons": [
-      "29"
+      "29",
+      "34"
     ],
     "firstLesson": "29",
     "example": "Bana ver!",
@@ -3425,7 +3536,8 @@
     ],
     "source": {
       "pages": [
-        69
+        69,
+        80
       ]
     }
   },
@@ -3435,7 +3547,8 @@
     "meaning": "إليك",
     "kind": "ضمير",
     "lessons": [
-      "29"
+      "29",
+      "31"
     ],
     "firstLesson": "29",
     "example": "Sana satmak istiyorum.",
@@ -3456,7 +3569,8 @@
     ],
     "source": {
       "pages": [
-        69
+        69,
+        74
       ]
     }
   },
@@ -3489,6 +3603,786 @@
       "pages": [
         68,
         69
+      ]
+    }
+  },
+  {
+    "id": "yazmak",
+    "word": "yazmak",
+    "meaning": "أن يكتب",
+    "kind": "فعل",
+    "lessons": [
+      "31",
+      "34"
+    ],
+    "firstLesson": "31",
+    "example": "Ona yazacağım.",
+    "translation": "سأكتب له.",
+    "forms": [
+      {
+        "text": "yazacağım",
+        "meaning": "سأكتب"
+      },
+      {
+        "text": "yazmayacağım",
+        "meaning": "لن أكتب"
+      }
+    ],
+    "grammar": [
+      "future-tense",
+      "future-negation",
+      "dative-pronouns",
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        72,
+        73,
+        81
+      ]
+    }
+  },
+  {
+    "id": "soylemek",
+    "word": "söylemek",
+    "meaning": "أن يقول / يخبر",
+    "kind": "فعل",
+    "lessons": [
+      "31",
+      "32"
+    ],
+    "firstLesson": "31",
+    "example": "Sana bir şey söylemek istiyorum.",
+    "translation": "أريد أن أقول لك شيئًا ما.",
+    "forms": [],
+    "note": "يأخذ المتلقي بصيغة «إلى»: sana söylemek «أن أقول لك»، onlara söylemek «أن أقول لهم».",
+    "grammar": [
+      "dative-pronouns",
+      "indefinite-bir",
+      "want-infinitive"
+    ],
+    "source": {
+      "pages": [
+        73,
+        74,
+        75
+      ]
+    }
+  },
+  {
+    "id": "bir",
+    "word": "bir",
+    "meaning": "واحد / أداة تنكير اختيارية",
+    "kind": "أداة",
+    "lessons": [
+      "31",
+      "32"
+    ],
+    "firstLesson": "31",
+    "example": "Bir ev.",
+    "translation": "بيت / بيت واحد.",
+    "forms": [
+      {
+        "text": "bir ev",
+        "meaning": "بيت واحد / بيت"
+      },
+      {
+        "text": "bir araba",
+        "meaning": "سيارة واحدة / سيارة"
+      },
+      {
+        "text": "bir şey",
+        "meaning": "شيء ما"
+      }
+    ],
+    "grammar": [
+      "indefinite-bir"
+    ],
+    "source": {
+      "pages": [
+        74,
+        75
+      ]
+    }
+  },
+  {
+    "id": "sey",
+    "word": "şey",
+    "meaning": "شيء",
+    "kind": "اسم",
+    "lessons": [
+      "31",
+      "32"
+    ],
+    "firstLesson": "31",
+    "example": "Sana bir şey söylemek istiyorum.",
+    "translation": "أريد أن أقول لك شيئًا ما.",
+    "forms": [
+      {
+        "text": "bir şey",
+        "meaning": "شيء ما"
+      }
+    ],
+    "grammar": [
+      "indefinite-bir"
+    ],
+    "source": {
+      "pages": [
+        74,
+        75
+      ]
+    }
+  },
+  {
+    "id": "sonra",
+    "word": "sonra",
+    "meaning": "لاحقًا / بعد قليل",
+    "kind": "أداة",
+    "lessons": [
+      "32"
+    ],
+    "firstLesson": "32",
+    "example": "Sonra onları göreceğim.",
+    "translation": "سأراهم لاحقًا.",
+    "forms": [],
+    "note": "يُخفَّف حرف n قليلًا في النطق الطبيعي، وتُقدَّم الكلمة في بداية الجملة بوصفها تعبير وقت.",
+    "grammar": [
+      "time-order",
+      "future-tense"
+    ],
+    "source": {
+      "pages": [
+        74,
+        75
+      ]
+    }
+  },
+  {
+    "id": "yarin",
+    "word": "yarın",
+    "meaning": "غدًا",
+    "kind": "اسم",
+    "lessons": [
+      "33"
+    ],
+    "firstLesson": "33",
+    "example": "Yarın gideceğim.",
+    "translation": "سأذهب غدًا.",
+    "forms": [],
+    "grammar": [
+      "time-order",
+      "future-tense"
+    ],
+    "source": {
+      "pages": [
+        77,
+        78
+      ]
+    }
+  },
+  {
+    "id": "karar-vermek",
+    "word": "karar vermek",
+    "meaning": "أن يقرر",
+    "kind": "فعل",
+    "lessons": [
+      "33"
+    ],
+    "firstLesson": "33",
+    "example": "Yarın karar vereceğim.",
+    "translation": "سأقرر غدًا.",
+    "forms": [
+      {
+        "text": "karar ver",
+        "meaning": "قرّر! (أمر مفرد)"
+      },
+      {
+        "text": "karar vereceğim",
+        "meaning": "سأقرر"
+      },
+      {
+        "text": "karar vereceğiz",
+        "meaning": "سنقرر"
+      }
+    ],
+    "note": "حرفيًا «يعطي قرارًا»؛ وكلمة karar «قرار» مشتركة مع العربية والفارسية.",
+    "grammar": [
+      "future-tense",
+      "imperative"
+    ],
+    "source": {
+      "pages": [
+        77
+      ]
+    }
+  },
+  {
+    "id": "gun",
+    "word": "gün",
+    "meaning": "يوم",
+    "kind": "اسم",
+    "lessons": [
+      "33"
+    ],
+    "firstLesson": "33",
+    "example": "Bugün karar vereceğim.",
+    "translation": "سأقرر اليوم.",
+    "forms": [
+      {
+        "text": "bugün",
+        "meaning": "اليوم (هذا اليوم)"
+      }
+    ],
+    "grammar": [
+      "vowel-harmony"
+    ],
+    "source": {
+      "pages": [
+        77
+      ]
+    }
+  },
+  {
+    "id": "bugun",
+    "word": "bugün",
+    "meaning": "اليوم",
+    "kind": "اسم",
+    "lessons": [
+      "33"
+    ],
+    "firstLesson": "33",
+    "example": "Bugün karar vereceğim.",
+    "translation": "سأقرر اليوم.",
+    "forms": [],
+    "note": "مؤلفة من bu + gün؛ لا يقع انسجام بين u وü لأنها كلمتان مركبتان لا أصل ولاحقة.",
+    "grammar": [
+      "vowel-harmony",
+      "time-order"
+    ],
+    "source": {
+      "pages": [
+        77
+      ]
+    }
+  },
+  {
+    "id": "icin",
+    "word": "için",
+    "meaning": "من أجل / لكي",
+    "kind": "أداة",
+    "lessons": [
+      "33"
+    ],
+    "firstLesson": "33",
+    "example": "Seni görmek için yarın buraya geleceğiz.",
+    "translation": "سنأتي إلى هنا غدًا لكي نراك.",
+    "forms": [],
+    "note": "تأتي بعد المصدر لإظهار الغرض: görmek için «لكي يرى»، almak için «لكي يشتري».",
+    "grammar": [
+      "purpose-icin"
+    ],
+    "source": {
+      "pages": [
+        78,
+        79
+      ]
+    }
+  },
+  {
+    "id": "misafir",
+    "word": "misafir",
+    "meaning": "ضيف",
+    "kind": "اسم",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Misafir.",
+    "translation": "ضيف.",
+    "forms": [],
+    "note": "كلمة مقترضة من الجذر العربي س-ف-ر؛ لا ينسجم حرف a مع i داخلها لأنها ليست تركية الأصل.",
+    "grammar": [
+      "vowel-harmony",
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        79,
+        80
+      ]
+    }
+  },
+  {
+    "id": "sarap",
+    "word": "şarap",
+    "meaning": "نبيذ",
+    "kind": "اسم",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Şarap.",
+    "translation": "نبيذ.",
+    "forms": [],
+    "note": "تُظهر تحول الباء إلى p في آخر الكلمة المقترضة من الجذر العربي ش-ر-ب.",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        80
+      ]
+    }
+  },
+  {
+    "id": "getirmek",
+    "word": "getirmek",
+    "meaning": "أن يُحضِر",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Bana getir!",
+    "translation": "أحضِره لي!",
+    "forms": [
+      {
+        "text": "getir",
+        "meaning": "أحضِر! (أمر مفرد)"
+      }
+    ],
+    "note": "مشتقة من gelmek + لاحقة التعدية tir (جعل الشيء يأتي) مع حذف l.",
+    "grammar": [
+      "word-derivation",
+      "imperative",
+      "dative-pronouns"
+    ],
+    "source": {
+      "pages": [
+        80
+      ]
+    }
+  },
+  {
+    "id": "ogrenmek",
+    "word": "öğrenmek",
+    "meaning": "أن يتعلّم",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Öğrenmek.",
+    "translation": "أن يتعلّم.",
+    "forms": [],
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        80,
+        81
+      ]
+    }
+  },
+  {
+    "id": "ogretmek",
+    "word": "öğretmek",
+    "meaning": "أن يعلّم",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Öğretmek.",
+    "translation": "أن يعلّم.",
+    "forms": [],
+    "note": "صيغة التعدية من öğrenmek «يتعلّم».",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        80,
+        81
+      ]
+    }
+  },
+  {
+    "id": "bildirmek",
+    "word": "bildirmek",
+    "meaning": "أن يُعلِم / يبلّغ",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Bildirmek.",
+    "translation": "أن يُعلِم / يبلّغ.",
+    "forms": [],
+    "note": "مشتقة من bilmek «يعرف» + dir (جعل الغير يعرف).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        80
+      ]
+    }
+  },
+  {
+    "id": "yedirmek",
+    "word": "yedirmek",
+    "meaning": "أن يُطعِم",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Yemek yedirmek.",
+    "translation": "إطعام الطعام.",
+    "forms": [],
+    "note": "مشتقة من yemek «يأكل» + dir (جعل الغير يأكل).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "anlamak",
+    "word": "anlamak",
+    "meaning": "أن يفهم",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Anlamak.",
+    "translation": "أن يفهم.",
+    "forms": [],
+    "note": "ترتبط في الأصل بـanmak «يستحضر في الذهن / يتذكر».",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "anlatmak",
+    "word": "anlatmak",
+    "meaning": "أن يشرح / يحكي / يروي",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Anlatmak.",
+    "translation": "أن يشرح / يحكي.",
+    "forms": [],
+    "note": "مشتقة من anlamak «يفهم» + t (جعل الغير يفهم).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "tanimak",
+    "word": "tanımak",
+    "meaning": "أن يعرف / يتعرّف على",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Tanımak.",
+    "translation": "أن يعرف / يتعرّف على.",
+    "forms": [],
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "tanitmak",
+    "word": "tanıtmak",
+    "meaning": "أن يُعرّف بـ / يقدّم",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Tanıtmak.",
+    "translation": "أن يُعرّف بـ / يقدّم.",
+    "forms": [],
+    "note": "مشتقة من tanımak «يعرف» + t (جعل الغير يتعرّف).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "alismak",
+    "word": "alışmak",
+    "meaning": "أن يعتاد على",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Alışmak.",
+    "translation": "أن يعتاد على.",
+    "forms": [],
+    "note": "صيغة المشاركة بلاحقة ış من almak «يأخذ».",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "bulmak",
+    "word": "bulmak",
+    "meaning": "أن يجد",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Bulmak.",
+    "translation": "أن يجد.",
+    "forms": [],
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "bulusmak",
+    "word": "buluşmak",
+    "meaning": "أن يلتقي",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Buluşmak.",
+    "translation": "أن يلتقي.",
+    "forms": [],
+    "note": "مشتقة من bulmak «يجد» + uş (يجد كل منهما الآخر).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "yazismak",
+    "word": "yazışmak",
+    "meaning": "أن يتراسل",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Yazışmak.",
+    "translation": "أن يتراسل.",
+    "forms": [],
+    "note": "مشتقة من yazmak «يكتب» + ış (يكتب كل منهما للآخر).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "atismak",
+    "word": "atışmak",
+    "meaning": "أن يتشاجر / يتجادل",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Atışmak.",
+    "translation": "أن يتشاجر / يتجادل.",
+    "forms": [],
+    "note": "مشتقة من atmak «يرمي» + ış.",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "tartmak",
+    "word": "tartmak",
+    "meaning": "أن يزن",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Tartmak.",
+    "translation": "أن يزن.",
+    "forms": [],
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "tartismak",
+    "word": "tartışmak",
+    "meaning": "أن يتجادل / يناقش",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Tartışmak.",
+    "translation": "أن يتجادل / يناقش.",
+    "forms": [],
+    "note": "مشتقة من tartmak «يزن» + ış (يقيس كل منهما الآخر).",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "gelismek",
+    "word": "gelişmek",
+    "meaning": "أن يتطور",
+    "kind": "فعل",
+    "lessons": [
+      "34"
+    ],
+    "firstLesson": "34",
+    "example": "Gelişmek.",
+    "translation": "أن يتطور.",
+    "forms": [],
+    "note": "مشتقة من gelmek «يأتي» + iş.",
+    "grammar": [
+      "word-derivation"
+    ],
+    "source": {
+      "pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "hos-geldin",
+    "word": "hoş geldin",
+    "meaning": "أهلًا بك / مرحبًا",
+    "kind": "أداة",
+    "lessons": [
+      "35"
+    ],
+    "firstLesson": "35",
+    "example": "Hoş geldiniz.",
+    "translation": "أهلًا بكم / أهلًا بحضرتك.",
+    "forms": [
+      {
+        "text": "hoş geldin",
+        "meaning": "أهلًا بك (مفرد غير رسمي)"
+      },
+      {
+        "text": "hoş geldiniz",
+        "meaning": "أهلًا بكم / بحضرتك (جمع أو رسمي)"
+      }
+    ],
+    "note": "حرفيًا «جئتَ بخير»؛ استُعملت في الدرس مدخلًا لبناء الزمن الماضي.",
+    "grammar": [
+      "past-tense",
+      "plural-formal-siz"
+    ],
+    "source": {
+      "pages": [
+        81,
+        83
+      ]
+    }
+  },
+  {
+    "id": "siz",
+    "word": "siz",
+    "meaning": "أنتم / حضرتك",
+    "kind": "ضمير",
+    "lessons": [
+      "35"
+    ],
+    "firstLesson": "35",
+    "example": "Buradayım ama siz değilsiniz.",
+    "translation": "أنا هنا لكنكم لستم هنا.",
+    "forms": [
+      {
+        "text": "değilsiniz",
+        "meaning": "أنتم لستم"
+      },
+      {
+        "text": "boşsunuz",
+        "meaning": "أنتم متفرغون"
+      },
+      {
+        "text": "istiyorsunuz",
+        "meaning": "أنتم تريدون"
+      },
+      {
+        "text": "geldiniz",
+        "meaning": "جئتم"
+      }
+    ],
+    "grammar": [
+      "plural-formal-siz",
+      "past-tense"
+    ],
+    "source": {
+      "pages": [
+        83,
+        84
       ]
     }
   }

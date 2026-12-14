@@ -5,6 +5,9 @@ order: 32
 description: احذف mak/mek، أضف ecek/acak، ثم نهاية الشخص. وتلطف k إلى ğ قبل im وiz.
 lessons:
   - "30"
+  - "31"
+  - "32"
+  - "33"
 source:
   pages:
     - 70
