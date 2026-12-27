@@ -1,5 +1,10 @@
 # Turkish Study Notebook · دفتر التركية
 
+[![Live Demo](https://img.shields.io/badge/Live-turkish--course--sums.vercel.app-111111?style=flat-square)](https://turkish-course-sums.vercel.app/)
+[![CI](https://github.com/sakrfaisal/turkish-course-sums/actions/workflows/ci.yml/badge.svg)](https://github.com/sakrfaisal/turkish-course-sums/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/sakrfaisal/turkish-course-sums?style=flat-square&color=2563eb)](https://github.com/sakrfaisal/turkish-course-sums/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0d9488?style=flat-square)](LICENSE)
+
 An Arabic-language review companion for [Language Transfer’s Introduction to Turkish](https://www.languagetransfer.org/turkish). It helps Arabic-speaking learners revisit a grammar point, remember a word form, or practice building a sentence after listening to a lesson.
 
 **[Open the live demo](https://turkish-course-sums.vercel.app/)** · [Try a lesson](https://turkish-course-sums.vercel.app/lessons/02/) · [Browse the vocabulary](https://turkish-course-sums.vercel.app/vocabulary/)
